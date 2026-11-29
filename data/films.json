@@ -14,7 +14,7 @@
   "year": 2026
  },
  "2 aile arasnda|2026|acktan,evgar,gunaydn,yakut": {
-  "checked": "2026-11-21T09:42:16"
+  "checked": "2026-11-29T11:08:40"
  },
  "2001 a space odyssey|2018|dullea,kubrick,lockwood,sylvester": {
   "checked": "2026-11-25T09:00:56",
@@ -281,10 +281,10 @@
   "year": 2026
  },
  "andrew lloyd webbers starlight express live on stage|2026|braich,marvin,ringrose,sullivan": {
-  "checked": "2026-11-21T09:42:25"
+  "checked": "2026-11-29T11:08:52"
  },
  "andrew lloyd webbers starlight express|2026|braich,marvin,ringrose,sullivan": {
-  "checked": "2026-11-21T09:42:13"
+  "checked": "2026-11-29T11:08:39"
  },
  "andrew lloyd webbers starlight express||": {
   "checked": "2026-11-13T09:02:10",
@@ -1416,7 +1416,7 @@
   "year": 2025
  },
  "cine chat film discussion club festive films||": {
-  "checked": "2026-11-22T10:17:59"
+  "checked": "2026-11-29T11:08:55"
  },
  "cine chat film discussion club guillermo del toro||": {
   "checked": "2026-10-30T09:02:10"
@@ -2103,13 +2103,13 @@
   "checked": "2026-10-30T09:02:00"
  },
  "dune part one reissue|2026|chalamet,ferguson,isaac,villeneuve": {
-  "checked": "2026-11-21T09:42:22"
+  "checked": "2026-11-29T11:08:49"
  },
  "dune part one||": {
   "checked": "2026-11-23T19:11:30"
  },
  "dune part two reissue|2026|chalamet,ferguson,villeneuve,zendaya": {
-  "checked": "2026-11-21T09:42:20"
+  "checked": "2026-11-29T11:08:47"
  },
  "dune part two|2026|bardem,bautista,butler,villeneuve": {
   "checked": "2026-11-21T09:42:17",
@@ -2125,6 +2125,13 @@
   "title": "Dune: Part Two",
   "year": 2024
  },
+ "dune part two|2026|chalamet,ferguson,villeneuve,zendaya": {
+  "checked": "2026-11-29T11:08:50",
+  "imdb": "tt15239678",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_.jpg",
+  "title": "Dune: Part Two",
+  "year": 2024
+ },
  "dune part two||": {
   "checked": "2026-11-26T09:02:12",
   "imdb": "tt15239678",
@@ -2133,7 +2140,7 @@
   "year": 2024
  },
  "dune parts one and two double bill|2026|": {
-  "checked": "2026-11-22T10:17:48"
+  "checked": "2026-11-29T11:08:43"
  },
  "dune|2026|bardem,bautista,isaac,villeneuve": {
   "checked": "2026-11-21T09:42:14",
@@ -2747,6 +2754,9 @@
   "title": "Klara and the Sun",
   "year": 2026
  },
+ "girlguiding screening hexed|2026|foster,jones,ullman,veerasunthorn": {
+  "checked": "2026-11-29T11:08:41"
+ },
  "girls like girls|2026|costa,hawke,kiyoko,molloy": {
   "checked": "2026-10-22T22:26:30",
   "imdb": "tt32432654",
@@ -3016,6 +3026,9 @@
   "title": "Scream",
   "year": 1996
  },
+ "harlan county usa|2026|kopple": {
+  "checked": "2026-11-29T11:08:45"
+ },
  "heart of the beast|2026|ayer,lambe,pitt,simmons": {
   "checked": "2026-10-22T22:26:26",
   "imdb": "tt7526136",
@@ -3207,6 +3220,13 @@
   "title": "Home Alone 2: Lost in New York",
   "year": 1992
  },
+ "home alone mulled wine and festive cakes||": {
+  "checked": "2026-11-29T11:08:52",
+  "imdb": "tt0099785",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzNmNmQ2ZDEtMTc1MS00NjNiLThlMGUtZmQxNTg1Nzg5NWMzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Home Alone",
+  "year": 1990
+ },
  "home alone|2018|columbus,culkin,hara,pesci": {
   "checked": "2026-11-08T14:14:43",
   "imdb": "tt0099785",
@@ -3300,6 +3320,13 @@
  },
  "how the grinch stole||": {
   "checked": "2026-11-25T09:01:01"
+ },
+ "how to make gravy||": {
+  "checked": "2026-11-29T11:08:54",
+  "imdb": "tt26315685",
+  "poster": "https://m.media-amazon.com/images/M/MV5BY2NmZjY0MTYtY2VkNC00ZmNjLTk2MzQtZDkxNDU2MjgzOGI0XkEyXkFqcGc@._V1_.jpg",
+  "title": "How to Make Gravy",
+  "year": 2024
  },
  "how to rob a bank|2026|davidson,hoult,kravitz,leitch": {
   "checked": "2026-11-03T14:59:21",
@@ -3691,10 +3718,10 @@
   "checked": "2026-11-09T09:01:43"
  },
  "jet lag the game hide seek italy|2026|chase,denby,doyle": {
-  "checked": "2026-11-22T10:17:52"
+  "checked": "2026-11-29T11:08:50"
  },
  "jet lag the game hide seek italy||": {
-  "checked": "2026-11-22T10:17:58"
+  "checked": "2026-11-29T11:08:52"
  },
  "jimi plays berkeley||": {
   "checked": "2026-11-13T09:02:11",
@@ -4127,6 +4154,9 @@
  "lord of the rings the rings of power series 3 episode 7|2026|": {
   "checked": "2026-11-16T09:01:12"
  },
+ "lord of the rings trilogy extended editions||": {
+  "checked": "2026-11-29T11:08:54"
+ },
  "lost children of tuam|2026|bennett,berry,dolan,mcelhinney": {
   "checked": "2026-10-22T22:26:26",
   "imdb": "tt37677758",
@@ -4150,6 +4180,13 @@
  },
  "love actually|2003|curtis,grant,neeson,nighy": {
   "checked": "2026-10-27T09:11:24",
+  "imdb": "tt0314331",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_.jpg",
+  "title": "Love Actually",
+  "year": 2003
+ },
+ "love actually|2026|curtis,firth,nighy,thompson": {
+  "checked": "2026-11-29T11:08:45",
   "imdb": "tt0314331",
   "poster": "https://m.media-amazon.com/images/M/MV5BYWRlZjcwYTgtYWJkOS00MGYwLTk3Y2ItNmU4NTg5Nzg2YTQ2XkEyXkFqcGc@._V1_.jpg",
   "title": "Love Actually",
@@ -4233,6 +4270,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BMjk5ZDUyMGYtMGU0NS00ODkxLWE2OTEtYjBkZDRiMDY2NGQ1XkEyXkFqcGc@._V1_.jpg",
   "title": "Making Marie Antoinette",
   "year": 2026
+ },
+ "man who fell to earth|2026|bowie,clark,roeg,torn": {
+  "checked": "2026-11-29T11:08:44",
+  "imdb": "tt0074851",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzNlOTNiNTEtMmU2Zi00Y2M5LWE2OWMtNGRlOWJkNjZmMWExXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Man Who Fell to Earth",
+  "year": 1976
  },
  "man who fell to earth||": {
   "checked": "2026-11-10T09:02:32",
@@ -4321,7 +4365,7 @@
   "checked": "2026-10-22T22:26:26"
  },
  "maverick epic adventures of david lean|2026|thompson": {
-  "checked": "2026-11-22T10:17:47"
+  "checked": "2026-11-29T11:08:42"
  },
  "maverick the epic adventures of david lean|2026|": {
   "checked": "2026-11-05T15:22:32",
@@ -4546,7 +4590,7 @@
   "year": 2001
  },
  "muppet christmas carol 35mm|2026|caine,henson,mackintosh,oz": {
-  "checked": "2026-11-22T10:17:57"
+  "checked": "2026-11-29T11:08:51"
  },
  "muppet christmas carol|2022|caine,henson,mackintosh,oz": {
   "checked": "2026-11-24T09:02:16",
@@ -4855,7 +4899,7 @@
   "checked": "2026-11-24T09:02:12"
  },
  "odyssey the imax experience|2026|damon,holland,nolan,theron": {
-  "checked": "2026-11-22T10:17:55"
+  "checked": "2026-11-29T11:08:46"
  },
  "odyssey|2026|damon,hathaway,holland,nolan": {
   "checked": "2026-10-22T22:26:30",
@@ -5869,7 +5913,7 @@
   "year": 2026
  },
  "santa contest|2026|bardon,han,sun,yantzi": {
-  "checked": "2026-11-22T10:17:44"
+  "checked": "2026-11-29T11:08:41"
  },
  "santosh 2025 from short to long form||": {
   "checked": "2026-11-02T16:59:02"
@@ -5976,7 +6020,7 @@
   "checked": "2026-10-31T09:16:28"
  },
  "screenwriting salon||": {
-  "checked": "2026-11-22T10:18:00"
+  "checked": "2026-11-29T11:08:56"
  },
  "secret lives of baba segi s wives|2026|adekola,ademoye,aigbe,oriahi": {
   "checked": "2026-11-26T09:02:04",
@@ -8655,6 +8699,10 @@
   "released": "2016-11-10"
  },
  "wd|tt2543298": {
+  "genres": [],
+  "released": null
+ },
+ "wd|tt26315685": {
   "genres": [],
   "released": null
  },
