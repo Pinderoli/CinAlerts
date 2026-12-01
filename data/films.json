@@ -514,6 +514,13 @@
  "bebefinn sing along movie|2026|byeon,emmerson,i,kyoung": {
   "checked": "2026-10-22T22:26:26"
  },
+ "behemoth|2026|arnett,azaria,gilroy,williams": {
+  "checked": "2026-12-01T09:01:48",
+  "imdb": "tt36415529",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_.jpg",
+  "title": "Behemoth!",
+  "year": 2026
+ },
  "behemoth|2026|arnett,gilroy,pascal,victor": {
   "checked": "2026-11-27T09:01:33",
   "imdb": "tt36415529",
@@ -523,6 +530,13 @@
  },
  "behemoth|2026|arnett,gilroy,pascal,wilde": {
   "checked": "2026-11-30T20:08:56",
+  "imdb": "tt36415529",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_.jpg",
+  "title": "Behemoth!",
+  "year": 2026
+ },
+ "behemoth|2026|gilroy,pascal,victor,wilde": {
+  "checked": "2026-12-01T09:02:00",
   "imdb": "tt36415529",
   "poster": "https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_.jpg",
   "title": "Behemoth!",
@@ -703,6 +717,9 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_.jpg",
   "title": "Blade Runner 2049",
   "year": 2017
+ },
+ "blockhead and microbudget workshop|2026|": {
+  "checked": "2026-12-01T09:01:55"
  },
  "blockhead microbudget feature workshop||": {
   "checked": "2026-10-28T09:01:51",
@@ -1381,6 +1398,13 @@
   "title": "Sister Midnight",
   "year": 2024
  },
+ "chao|2026|aoki,suzuka,yamada": {
+  "checked": "2026-12-01T09:01:49",
+  "imdb": "tt36592916",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGIyYmM1M2EtYjEwYS00MzhkLWFkMGEtM2IyMjNjZGNkMmFlXkEyXkFqcGc@._V1_.jpg",
+  "title": "ChaO",
+  "year": 2025
+ },
  "charity screening inside out|2026|black,carmen,hader,lane": {
   "checked": "2026-11-01T09:20:08"
  },
@@ -1646,6 +1670,9 @@
   "title": "Comrade Kalyan",
   "year": 2026
  },
+ "conferencing 2 hour|2021|": {
+  "checked": "2026-12-01T09:01:53"
+ },
  "conferencing 4 hour|2021|": {
   "checked": "2026-11-04T09:02:20"
  },
@@ -1743,6 +1770,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BNTc1ZWJjMDEtYjY3Yy00ZjQ3LTk5ZjMtOTczNGQ3YjU3M2ZhXkEyXkFqcGc@._V1_.jpg",
   "title": "De Gaulle: Résistance",
   "year": 2026
+ },
+ "dead poets society|1989|hawke,leonard,weir,williams": {
+  "checked": "2026-12-01T09:02:00",
+  "imdb": "tt0097165",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDYwNGVlY2ItMWYxMS00YjZiLWE5MTAtYWM5NWQ2ZWJjY2Q3XkEyXkFqcGc@._V1_.jpg",
+  "title": "Dead Poets Society",
+  "year": 1989
  },
  "dead souls||": {
   "checked": "2026-10-25T09:27:58",
@@ -2128,6 +2162,13 @@
  "dune part two reissue|2026|chalamet,ferguson,villeneuve,zendaya": {
   "checked": "2026-11-29T11:08:47"
  },
+ "dune part two|2024|chalamet,ferguson,villeneuve,zendaya": {
+  "checked": "2026-12-01T09:01:57",
+  "imdb": "tt15239678",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_.jpg",
+  "title": "Dune: Part Two",
+  "year": 2024
+ },
  "dune part two|2026|bardem,bautista,butler,villeneuve": {
   "checked": "2026-11-21T09:42:17",
   "imdb": "tt15239678",
@@ -2213,6 +2254,20 @@
   "imdb": "tt38773219",
   "poster": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_.jpg",
   "title": "Ebenezer",
+  "year": 2026
+ },
+ "eetha|2026|hooda,joshi,kapoor,utekar": {
+  "checked": "2026-12-01T09:01:55",
+  "imdb": "tt38840418",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDM0ZTgxYjMtMDI3MC00OGUxLTk4N2EtN2U3N2NlY2JhN2MxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Eetha",
+  "year": 2026
+ },
+ "eetha|2026|jadhav,joshi,patekar,utekar": {
+  "checked": "2026-12-01T09:01:49",
+  "imdb": "tt38840418",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDM0ZTgxYjMtMDI3MC00OGUxLTk4N2EtN2U3N2NlY2JhN2MxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Eetha",
   "year": 2026
  },
  "eh din roz ni aune punjabi|2026|achhra,mann,sekhon": {
@@ -2427,6 +2482,13 @@
   "title": "The Fallow Few",
   "year": 2025
  },
+ "fast and the furious|2026|cohen,diesel,levine,walker": {
+  "checked": "2026-12-01T09:01:51",
+  "imdb": "tt0232500",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGRiMDE1NTMtMThmZS00YjE4LWI1ODQtNjRkZGZlOTg2MGE1XkEyXkFqcGc@._V1_.jpg",
+  "title": "The Fast and the Furious",
+  "year": 2001
+ },
  "fatherland|2026|diehl,huller,pawlikowski,zischler": {
   "checked": "2026-10-22T22:26:26",
   "imdb": "tt37304295",
@@ -2495,6 +2557,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BYmU3YWJiZTUtZmEyNS00NjFiLWE0NDctMGJjNDM0MTA2MWE1XkEyXkFqcGc@._V1_.jpg",
   "title": "Filipiñana",
   "year": 2026
+ },
+ "finding my voice||dons,garness,moran,ryan": {
+  "checked": "2026-12-01T09:01:56",
+  "imdb": "tt19119132",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTc0NDdiMDYtMmM4ZC00OWY5LTg0YWEtMWJlMGFlNDUxNGU3XkEyXkFqcGc@._V1_.jpg",
+  "title": "Finding My Voice",
+  "year": 2025
  },
  "fjord members preview||carlehed,mungiu,reinsve,stan": {
   "checked": "2026-11-04T09:02:24"
@@ -3230,6 +3299,13 @@
   "title": "The Holiday",
   "year": 2006
  },
+ "home alone 2 lost in new york|1992|columbus,culkin,pesci,stern": {
+  "checked": "2026-12-01T09:01:55",
+  "imdb": "tt0104431",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGEyYzRmNzYtYzJjZi00ZjhlLWJiNDktYzZhNTgxMzc1NThlXkEyXkFqcGc@._V1_.jpg",
+  "title": "Home Alone 2: Lost in New York",
+  "year": 1992
+ },
  "home alone 2 lost in new york|2024|columbus,culkin,pesci,stern": {
   "checked": "2026-11-15T14:40:16",
   "imdb": "tt0104431",
@@ -3446,6 +3522,13 @@
   "title": "Hybe Cheering Party",
   "year": 2026
  },
+ "i artificial intelligence|2026|gleeson,law,osment,spielberg": {
+  "checked": "2026-12-01T09:01:50",
+  "imdb": "tt0212720",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODA1YjhhZDctM2Y1ZS00ODkyLWFmMTAtZGY5YWEzNzRjYzA1XkEyXkFqcGc@._V1_.jpg",
+  "title": "A.I. Artificial Intelligence",
+  "year": 2001
+ },
  "i love boosters|2026|ackie,gonzalez,palmer,riley": {
   "checked": "2026-10-22T22:26:26",
   "imdb": "tt30827810",
@@ -3528,6 +3611,20 @@
   "imdb": "tt38991615",
   "poster": "https://m.media-amazon.com/images/M/MV5BYThjZWE0NzUtZDg4YS00ZWQzLWI5ZTktYmViZTgzZDUxZWE4XkEyXkFqcGc@._V1_.jpg",
   "title": "I See Buildings Fall Like Lightning",
+  "year": 2026
+ },
+ "idupu kayitham|2026|dondapati,durga,gomatam,priyadarshi": {
+  "checked": "2026-12-01T09:01:56",
+  "imdb": "tt33059523",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTliNmUwM2MtMjIzYi00NzYzLThjM2MtNDQ1OGI1MmZlYjkzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Idupu Kayitham",
+  "year": 2026
+ },
+ "idupu kayitham|2026|dondapati,durga,gomatam,pulikonda": {
+  "checked": "2026-12-01T09:01:52",
+  "imdb": "tt33059523",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTliNmUwM2MtMjIzYi00NzYzLThjM2MtNDQ1OGI1MmZlYjkzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Idupu Kayitham",
   "year": 2026
  },
  "iff 2026 how to train your dragon||": {
@@ -3683,6 +3780,13 @@
  },
  "irregular at magic high school yotsuba succession arc japanese|2026|hayami,nakamura,saito,stone": {
   "checked": "2026-11-04T09:02:31"
+ },
+ "issakaba returns|2026|dede,imasuen,mokeme,rex": {
+  "checked": "2026-12-01T09:01:59",
+  "imdb": "tt50998385",
+  "poster": null,
+  "title": "Issakaba Returns",
+  "year": 2026
  },
  "it s a wonderful life|2026|barrymore,capra,reed,stewart": {
   "checked": "2026-11-28T09:06:00",
@@ -4284,6 +4388,12 @@
   "title": "Between Worlds",
   "year": 2018
  },
+ "maatrubhumi may war rest in peace|2026|khan,lakhia,rishi,singh": {
+  "checked": "2026-12-01T09:01:55"
+ },
+ "maatrubhumi may war rest in peace|2026|khan,lakhia,singh": {
+  "checked": "2026-12-01T09:01:48"
+ },
  "mad world donnie darko||": {
   "checked": "2026-10-30T09:02:05"
  },
@@ -4348,6 +4458,20 @@
  },
  "manon|2026|bracewell,macmillan,naghdi": {
   "checked": "2026-10-30T09:01:51"
+ },
+ "many many happy returns|2026|alumoodan,jacob,jayaram,khabeer": {
+  "checked": "2026-12-01T09:01:56",
+  "imdb": "tt39390509",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTVjZTlmYjctMjI2MC00NzdmLTk5YjItYjRlOTllZTY5NGI3XkEyXkFqcGc@._V1_.jpg",
+  "title": "Many Many Happy Returns",
+  "year": 2026
+ },
+ "many many happy returns|2026|alumoodan,jayaram,khabeer,lal": {
+  "checked": "2026-12-01T09:01:49",
+  "imdb": "tt39390509",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTVjZTlmYjctMjI2MC00NzdmLTk5YjItYjRlOTllZTY5NGI3XkEyXkFqcGc@._V1_.jpg",
+  "title": "Many Many Happy Returns",
+  "year": 2026
  },
  "marama|2026|myers,osborne,stappard,stephens": {
   "checked": "2026-11-24T09:02:14",
@@ -4418,8 +4542,22 @@
   "title": "Maverick: The Epic Adventures of David Lean",
   "year": 2026
  },
+ "maverick the epic adventures of david lean||": {
+  "checked": "2026-12-01T09:02:01",
+  "imdb": "tt35675151",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGUwYmUyN2YtOTlkMS00ZDUzLTk1NGUtMWRkZDFiOWQ4NGYxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Maverick: The Epic Adventures of David Lean",
+  "year": 2026
+ },
  "mayan malayalam|2026|gopinath,jayasurya,jose,raj": {
   "checked": "2026-11-25T09:00:57"
+ },
+ "mayan|2026|": {
+  "checked": "2026-12-01T09:01:49",
+  "imdb": "tt15310694",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTljMDg5NmEtOGRkMS00YWRlLWE1ZGEtMGNjM2I4YTM1MThiXkEyXkFqcGc@._V1_.jpg",
+  "title": "Mayan",
+  "year": 2024
  },
  "mayan|2026|gopinath,jayasurya,jose,raj": {
   "checked": "2026-11-24T09:02:17"
@@ -4685,6 +4823,9 @@
   "title": "Mysaa",
   "year": 2026
  },
+ "mysaa|2026|pulle,ramesh,ravindran,samuthirakani": {
+  "checked": "2026-12-01T09:01:53"
+ },
  "mystery birthday preview||": {
   "checked": "2026-11-30T20:09:02"
  },
@@ -4929,6 +5070,13 @@
   "title": "Obsession",
   "year": 2025
  },
+ "ocean s eleven|2026|damon,garcia,pitt,soderbergh": {
+  "checked": "2026-12-01T09:01:52",
+  "imdb": "tt0240772",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmNhZDkxYTgtMDM3ZC00NTQ3LWFjZTUtNzc1Y2QyNWZjNDRmXkEyXkFqcGc@._V1_.jpg",
+  "title": "Ocean's Eleven",
+  "year": 2001
+ },
  "ocean with david attenborough|2025|attenborough,nowlan": {
   "checked": "2026-11-12T09:02:21",
   "imdb": "tt33022710",
@@ -4998,6 +5146,13 @@
  },
  "on demand looking up|2026|": {
   "checked": "2026-11-24T09:02:09"
+ },
+ "once upon a time in harlem|2026|greaves": {
+  "checked": "2026-12-01T09:01:54",
+  "imdb": "tt39163347",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmNkNTQyMTMtMGRlOS00YzdmLWI1MmMtNDRkYWIzNzFkOGQwXkEyXkFqcGc@._V1_.jpg",
+  "title": "Once Upon a Time in Harlem",
+  "year": 2026
  },
  "once upon a time in suffolk||": {
   "checked": "2026-11-22T10:17:59",
@@ -5075,6 +5230,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BMDVlYjdiZDctMzQwMi00YTE4LTlmZTItZGUyNDQ5MjA1ODgwXkEyXkFqcGc@._V1_.jpg",
   "title": "Opening Night",
   "year": 1977
+ },
+ "oppenheimer|2025|blunt,modine,murphy,nolan": {
+  "checked": "2026-12-01T09:01:52",
+  "imdb": "tt15398776",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2JkMDc5MGQtZjg3YS00NmFiLWIyZmQtZTJmNTM5MjVmYTQ4XkEyXkFqcGc@._V1_.jpg",
+  "title": "Oppenheimer",
+  "year": 2023
  },
  "other mommy|2026|chastain,clark,duplass,savage": {
   "checked": "2026-10-22T22:26:28",
@@ -5213,6 +5375,13 @@
  },
  "paper tiger||": {
   "checked": "2026-11-23T19:11:23",
+  "imdb": "tt34385689",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMWRlNDNmNGQtY2ExMy00OWI4LTllNWQtZjA5YWQzZmNlYmI4XkEyXkFqcGc@._V1_.jpg",
+  "title": "Paper Tiger",
+  "year": 2026
+ },
+ "paper tiger||driver,gray,johansson,teller": {
+  "checked": "2026-12-01T09:01:59",
   "imdb": "tt34385689",
   "poster": "https://m.media-amazon.com/images/M/MV5BMWRlNDNmNGQtY2ExMy00OWI4LTllNWQtZjA5YWQzZmNlYmI4XkEyXkFqcGc@._V1_.jpg",
   "title": "Paper Tiger",
@@ -5599,6 +5768,13 @@
  "projection hold||": {
   "checked": "2026-10-27T09:13:37"
  },
+ "przepis na swieta|2026|jastrzebska,mietielica,niec,stramowski": {
+  "checked": "2026-12-01T09:01:57",
+  "imdb": "tt52076144",
+  "poster": null,
+  "title": "Przepis Na Swieta",
+  "year": 2026
+ },
  "przepis na swieta|2026|mietielica,niec,stenka,stramowski": {
   "checked": "2026-11-27T09:01:31",
   "imdb": "tt52076144",
@@ -5754,6 +5930,13 @@
   "imdb": "tt18270542",
   "poster": "https://m.media-amazon.com/images/M/MV5BZTE5OTkyYzYtOWVmZS00Y2E2LTk2NmMtZmE4Y2NkYTI2M2ZmXkEyXkFqcGc@._V1_.jpg",
   "title": "Ray Gunn",
+  "year": 2026
+ },
+ "raye this symphony may contain hope|2026|mangat,raye": {
+  "checked": "2026-12-01T09:01:54",
+  "imdb": "tt51436666",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTZlMzE5ODItOGMxNy00MWZmLTg2ODgtNzc2MDRhNjg1ZjExXkEyXkFqcGc@._V1_.jpg",
+  "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
   "year": 2026
  },
  "raye this symphony may contain hope||": {
@@ -6040,6 +6223,9 @@
   "title": "Scream",
   "year": 1996
  },
+ "screen hire 2 hours|2020|": {
+  "checked": "2026-12-01T09:01:51"
+ },
  "screen hire 3 hours|2021|": {
   "checked": "2026-11-24T09:02:10"
  },
@@ -6059,6 +6245,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BODNiODM0MzAtMmJmMS00NTNkLTg2OGYtMDlmZjg3ZTdiMGRiXkEyXkFqcGc@._V1_.jpg",
   "title": "Jazz on a Summer's Day",
   "year": 1959
+ },
+ "screen talks the holdovers|2026|giamatti,payne,randolph,sessa": {
+  "checked": "2026-12-01T09:01:55",
+  "imdb": "tt14849194",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOWY3MjUzZTctOTI5ZC00MDA5LTk4ZTMtZWJjNjRmMzE4ZmI2XkEyXkFqcGc@._V1_.jpg",
+  "title": "The Holdovers",
+  "year": 2023
  },
  "screen talks the worst person in the world|2026|brenner,lie,reinsve,trier": {
   "checked": "2026-11-04T09:02:22",
@@ -6082,6 +6275,20 @@
  },
  "secret screening 2nd nov|2026|": {
   "checked": "2026-10-30T09:01:49"
+ },
+ "secretary|2003|davies,gyllenhaal,shainberg,spader": {
+  "checked": "2026-12-01T09:02:00",
+  "imdb": "tt0274812",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjA5ODIzMTQ4M15BMl5BanBnXkFtZTYwMDgwNDA3._V1_.jpg",
+  "title": "Secretary",
+  "year": 2002
+ },
+ "see film first sff the cat in the hat||berry,carloni,gomez,hader": {
+  "checked": "2026-12-01T09:01:59",
+  "imdb": "tt2321555",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Cat in the Hat",
+  "year": 2026
  },
  "see if they drown halloween fundraising screening||": {
   "checked": "2026-10-22T22:26:33"
@@ -6550,6 +6757,13 @@
   "title": "The Super Mario Galaxy Movie",
   "year": 2026
  },
+ "super troopers 3|2026|chandrasekhar,heffernan,lemme": {
+  "checked": "2026-12-01T09:01:56",
+  "imdb": "tt8820258",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzY3MmJlZGYtNTk1OS00NTE5LWEzOGYtMjIzODU5MWNhYWFjXkEyXkFqcGc@._V1_.jpg",
+  "title": "Super Troopers 3",
+  "year": 2026
+ },
  "supergirl|2026|alcock,gillespie,ridley,schoenaerts": {
   "checked": "2026-11-22T10:17:54",
   "imdb": "tt8814476",
@@ -6778,6 +6992,20 @@
   "imdb": "tt38188218",
   "poster": "https://m.media-amazon.com/images/M/MV5BYmIyMmQ5YjEtMGZjYy00MTUzLWJiNTItYmJhZDA2ZWVhOGQ0XkEyXkFqcGc@._V1_.jpg",
   "title": "Traces of Justice",
+  "year": 2026
+ },
+ "train|2026|haasan,jayaram,mysskin,nassar": {
+  "checked": "2026-12-01T09:01:49",
+  "imdb": "tt27192640",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2I1N2JjNGItMTg5NS00YTg2LTkyMTItMGY1YjA4ZGU2ODNmXkEyXkFqcGc@._V1_.jpg",
+  "title": "Train",
+  "year": 2026
+ },
+ "train|2026|haasan,jayaram,mysskin,sethupathi": {
+  "checked": "2026-12-01T09:01:55",
+  "imdb": "tt27192640",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2I1N2JjNGItMTg5NS00YTg2LTkyMTItMGY1YjA4ZGU2ODNmXkEyXkFqcGc@._V1_.jpg",
+  "title": "Train",
   "year": 2026
  },
  "traitors finale watch party||": {
@@ -7025,6 +7253,13 @@
  },
  "violent night 2|2026|bell,harbour,harris,wirkola": {
   "checked": "2026-11-25T17:55:35",
+  "imdb": "tt32432428",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_.jpg",
+  "title": "Violent Night 2",
+  "year": 2026
+ },
+ "violent night 2|2026|friedman,harbour,harris,wirkola": {
+  "checked": "2026-12-01T09:01:46",
   "imdb": "tt32432428",
   "poster": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_.jpg",
   "title": "Violent Night 2",
@@ -7502,6 +7737,14 @@
   ],
   "released": "1988-11-04"
  },
+ "wd|tt0097165": {
+  "genres": [
+   "drama film",
+   "teen film",
+   "coming-of-age film"
+  ],
+  "released": "1989-06-02"
+ },
  "wd|tt0098635": {
   "genres": [
    "comedy film",
@@ -7898,6 +8141,14 @@
   ],
   "released": "2000-01-01"
  },
+ "wd|tt0212720": {
+  "genres": [
+   "drama film",
+   "science fiction film",
+   "post-apocalyptic film"
+  ],
+  "released": "2001-06-29"
+ },
  "wd|tt0230600": {
   "genres": [
    "drama film",
@@ -7905,6 +8156,24 @@
    "mystery film"
   ],
   "released": "2001-08-02"
+ },
+ "wd|tt0232500": {
+  "genres": [
+   "action film",
+   "crime film",
+   "thriller film"
+  ],
+  "released": "2001-06-22"
+ },
+ "wd|tt0240772": {
+  "genres": [
+   "action film",
+   "comedy film",
+   "heist film",
+   "adventure film",
+   "mystery film"
+  ],
+  "released": "2001-01-01"
  },
  "wd|tt0245184": {
   "genres": [],
@@ -7974,6 +8243,14 @@
    "musical film"
   ],
   "released": "2002-02-13"
+ },
+ "wd|tt0274812": {
+  "genres": [
+   "drama film",
+   "romance film",
+   "romantic comedy"
+  ],
+  "released": "2002-01-01"
  },
  "wd|tt0276751": {
   "genres": [
@@ -8529,6 +8806,10 @@
   ],
   "released": "2025-09-05"
  },
+ "wd|tt15310694": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt15352542": {
   "genres": [
    "adventure film",
@@ -8537,6 +8818,16 @@
    "family film"
   ],
   "released": "2024-06-11"
+ },
+ "wd|tt15398776": {
+  "genres": [
+   "drama film",
+   "biographical film",
+   "epic film",
+   "historical film",
+   "thriller film"
+  ],
+  "released": "2023-07-11"
  },
  "wd|tt1562872": {
   "genres": [
@@ -8608,6 +8899,10 @@
    "dystopian film"
   ],
   "released": "2017-10-04"
+ },
+ "wd|tt19119132": {
+  "genres": [],
+  "released": null
  },
  "wd|tt19398884": {
   "genres": [],
@@ -8848,6 +9143,10 @@
    "survival film"
   ],
   "released": "2026-08-09"
+ },
+ "wd|tt27192640": {
+  "genres": [],
+  "released": null
  },
  "wd|tt27219293": {
   "genres": [],
@@ -9338,6 +9637,10 @@
   "genres": [],
   "released": null
  },
+ "wd|tt33059523": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt33071426": {
   "genres": [
    "drama film",
@@ -9687,6 +9990,13 @@
   ],
   "released": "2026-10-08"
  },
+ "wd|tt36592916": {
+  "genres": [
+   "fantasy film",
+   "romance film"
+  ],
+  "released": "2025-08-15"
+ },
  "wd|tt3682448": {
   "genres": [
    "war film",
@@ -9994,6 +10304,12 @@
   ],
   "released": "2026-05-19"
  },
+ "wd|tt38840418": {
+  "genres": [
+   "biographical film"
+  ],
+  "released": "2026-12-04"
+ },
  "wd|tt38854628": {
   "genres": [],
   "released": null
@@ -10134,6 +10450,10 @@
   "released": "2026-02-16"
  },
  "wd|tt39382862": {
+  "genres": [],
+  "released": null
+ },
+ "wd|tt39390509": {
   "genres": [],
   "released": null
  },
@@ -10518,6 +10838,10 @@
   "genres": [],
   "released": null
  },
+ "wd|tt50998385": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt51436666": {
   "genres": [],
   "released": null
@@ -10710,6 +11034,12 @@
   ],
   "released": "2026-06-22"
  },
+ "wd|tt8820258": {
+  "genres": [
+   "comedy film"
+  ],
+  "released": "2026-08-07"
+ },
  "wd|tt9067182": {
   "genres": [
    "drama film"
@@ -10724,6 +11054,13 @@
  },
  "we are born good cantonese|2026|pang,yeung,ying,yip": {
   "checked": "2026-11-25T09:00:52"
+ },
+ "we are born good|2026|chuen,chung,pang,yeung": {
+  "checked": "2026-12-01T09:01:58",
+  "imdb": "tt36563084",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmMwN2FkMmMtYTk2Zi00MDY1LWFlZDQtM2JlZWMyNzA0NmJlXkEyXkFqcGc@._V1_.jpg",
+  "title": "We Are Born Good",
+  "year": 2026
  },
  "we are born good||": {
   "checked": "2026-11-30T20:09:03",
