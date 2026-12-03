@@ -423,6 +423,27 @@
   "title": "Avedon",
   "year": 2026
  },
+ "avengers doomsday|2026|evans,hemsworth,jr,russo": {
+  "checked": "2026-12-03T08:55:12",
+  "imdb": "tt21357150",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Avengers: Doomsday",
+  "year": 2026
+ },
+ "avengers doomsday|2026|harbour,kirby,pugh,russo": {
+  "checked": "2026-12-03T08:55:12",
+  "imdb": "tt21357150",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Avengers: Doomsday",
+  "year": 2026
+ },
+ "avengers doomsday||": {
+  "checked": "2026-12-03T08:55:13",
+  "imdb": "tt21357150",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Avengers: Doomsday",
+  "year": 2026
+ },
  "bachelor party d eux malayalam|2026|boban,gafoor,neerad,thomas": {
   "checked": "2026-11-26T09:02:09"
  },
@@ -2580,7 +2601,7 @@
   "year": 2026
  },
  "festive fun with peppa|2026|": {
-  "checked": "2026-11-25T17:55:35"
+  "checked": "2026-12-03T08:55:13"
  },
  "filipinana|2026|agoto,guzman,hooshmand,manuel": {
   "checked": "2026-11-17T16:51:19",
@@ -2904,6 +2925,9 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BMjc5MjllMGUtMDIwMS00ZDVkLWEzODQtM2NlMTMwMTZhNThmXkEyXkFqcGc@._V1_.jpg",
   "title": "Godzilla Minus One",
   "year": 2023
+ },
+ "godzilla minus zero minus color|2026|": {
+  "checked": "2026-12-03T08:55:12"
  },
  "godzilla minus zero|2026|hamabe,kamiki,tanaka,yamazaki": {
   "checked": "2026-10-22T22:26:26",
@@ -3818,6 +3842,13 @@
   "poster": null,
   "title": "Issakaba Returns",
   "year": 2026
+ },
+ "it s a wonderful life mulled wine and carols||": {
+  "checked": "2026-12-03T08:55:13",
+  "imdb": "tt0038650",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDM4OWFhYjEtNTE5Yy00NjcyLTg5N2UtZDQwNDZlYjlmNDU5XkEyXkFqcGc@._V1_.jpg",
+  "title": "It's a Wonderful Life",
+  "year": 1946
  },
  "it s a wonderful life|2026|barrymore,capra,reed,stewart": {
   "checked": "2026-11-28T09:06:00",
@@ -5082,10 +5113,10 @@
   "year": 2026
  },
  "nutcracker|2026|clarke,hay,magri": {
-  "checked": "2026-11-25T17:55:35"
+  "checked": "2026-12-03T08:55:12"
  },
  "nutcracker|2026|clarke,hay,magri,wright": {
-  "checked": "2026-11-25T17:55:35"
+  "checked": "2026-12-03T08:55:13"
  },
  "nutcracker|2026|hay,nakao,tsembenhoi": {
   "checked": "2026-11-26T09:02:03"
@@ -7307,7 +7338,7 @@
   "year": 1983
  },
  "vinyl sisters||": {
-  "checked": "2026-11-12T15:56:11"
+  "checked": "2026-12-03T08:55:14"
  },
  "violent night 2|2026|bell,harbour,harris,wirkola": {
   "checked": "2026-11-25T17:55:35",
@@ -9020,6 +9051,15 @@
    "post-apocalyptic film"
   ],
   "released": "2026-08-26"
+ },
+ "wd|tt21357150": {
+  "genres": [
+   "adventure film",
+   "superhero film",
+   "action film",
+   "science fiction film"
+  ],
+  "released": "2026-12-17"
  },
  "wd|tt2166542": {
   "genres": [
@@ -11221,6 +11261,13 @@
  },
  "whispers in the woods|2026|munier": {
   "checked": "2026-11-09T09:01:51",
+  "imdb": "tt32368068",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTEwMTA5OGItN2FlNS00ZjFiLWIyNzktYTVmZDZlOGNlMGYwXkEyXkFqcGc@._V1_.jpg",
+  "title": "Whispers in the Woods",
+  "year": 2025
+ },
+ "whispers in the woods||": {
+  "checked": "2026-12-03T08:55:14",
   "imdb": "tt32368068",
   "poster": "https://m.media-amazon.com/images/M/MV5BYTEwMTA5OGItN2FlNS00ZjFiLWIyNzktYTVmZDZlOGNlMGYwXkEyXkFqcGc@._V1_.jpg",
   "title": "Whispers in the Woods",
