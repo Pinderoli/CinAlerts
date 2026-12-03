@@ -437,6 +437,13 @@
   "title": "Avengers: Doomsday",
   "year": 2026
  },
+ "avengers doomsday|2026|harbour,mackie,marsden,russo": {
+  "checked": "2026-12-03T09:01:24",
+  "imdb": "tt21357150",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Avengers: Doomsday",
+  "year": 2026
+ },
  "avengers doomsday||": {
   "checked": "2026-12-03T08:55:13",
   "imdb": "tt21357150",
@@ -4836,6 +4843,13 @@
   "title": "Mrs. Harris Goes to Paris",
   "year": 2022
  },
+ "mulholland drive|2026|briscoe,forster,lynch,theroux": {
+  "checked": "2026-12-03T09:01:24",
+  "imdb": "tt0166924",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjliY2UwMjQtYjVlNi00NzExLTg1MDMtMjE2OTYwYjI0NTcxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Mulholland Drive",
+  "year": 2001
+ },
  "mummy returns||": {
   "checked": "2026-10-24T09:35:44",
   "imdb": "tt0209163",
@@ -5856,6 +5870,9 @@
  },
  "przepis na swieta polish|2026|jastrzebska,mietielica,niec,stramowski": {
   "checked": "2026-12-02T09:02:38"
+ },
+ "przepis na swieta the perfect holiday recipe|2026|jastrzebska,mietielica,niec,stramowski": {
+  "checked": "2026-12-03T09:01:24"
  },
  "przepis na swieta|2026|jastrzebska,mietielica,niec,stramowski": {
   "checked": "2026-12-01T09:01:57",
@@ -8174,6 +8191,30 @@
    "children's film"
   ],
   "released": "1999-07-31"
+ },
+ "wd|tt0166924": {
+  "genres": [
+   "independent film",
+   "experimental film",
+   "horror film",
+   "drama film",
+   "fantasy film",
+   "romance film",
+   "crime film",
+   "art film",
+   "surrealist film",
+   "thriller film",
+   "mystery film",
+   "neo-noir",
+   "suspense film",
+   "crime thriller film",
+   "LGBTQ-related film",
+   "psychological drama film",
+   "psychological horror film",
+   "psychological thriller film",
+   "crime drama film"
+  ],
+  "released": "2001-01-01"
  },
  "wd|tt0170016": {
   "genres": [
