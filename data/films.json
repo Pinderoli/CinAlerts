@@ -129,6 +129,20 @@
   "title": "Backrooms",
   "year": 2026
  },
+ "after dark in bruges|2026|farrell,fiennes,gleeson,mcdonagh": {
+  "checked": "2026-12-05T10:57:09",
+  "imdb": "tt0780536",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjliZjBlNDItOWUyZC00ZTExLTg5NmUtNzE5ZmQyZWVmZmE5XkEyXkFqcGc@._V1_.jpg",
+  "title": "In Bruges",
+  "year": 2008
+ },
+ "after dark kiss kiss bang bang|2026|black,jr,kilmer,monaghan": {
+  "checked": "2026-12-05T10:57:10",
+  "imdb": "tt0373469",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODUyMTA2MWQtM2IxMC00ZGJlLWJiOWEtMDg2ZDIyZmIxMmMyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Kiss Kiss Bang Bang",
+  "year": 2005
+ },
  "after dark la haine|2026|cassel,kassovitz,kounde,taghmaoui": {
   "checked": "2026-10-24T09:35:41",
   "imdb": "tt0113247",
@@ -386,6 +400,9 @@
   "title": "Arthur Christmas",
   "year": 2011
  },
+ "artificial unlimited screening||": {
+  "checked": "2026-12-05T10:57:09"
+ },
  "ash and crayons||": {
   "checked": "2026-11-10T09:02:33",
   "imdb": "tt43586637",
@@ -630,7 +647,7 @@
   "year": 2026
  },
  "big ritzy quiz||": {
-  "checked": "2026-11-27T17:24:52"
+  "checked": "2026-12-05T10:57:12"
  },
  "big screen karaoke||": {
   "checked": "2026-11-27T17:24:52"
@@ -764,7 +781,7 @@
   "year": 2026
  },
  "blues at the ritzy||": {
-  "checked": "2026-11-21T09:42:30"
+  "checked": "2026-12-05T10:57:12"
  },
  "bohurupi the golden daku|2026|mukherjee,sengupta": {
   "checked": "2026-10-22T22:26:28",
@@ -799,6 +816,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BMTY4MTUxMjQ5OV5BMl5BanBnXkFtZTcwNTUyMzg5Ng@@._V1_.jpg",
   "title": "Mission: Impossible - Ghost Protocol",
   "year": 2011
+ },
+ "bram stoker s dracula||": {
+  "checked": "2026-12-05T10:57:12",
+  "imdb": "tt0103874",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmVhNzhlMzMtYjJkNy00ODU4LWJmMjUtYzdlMGI3MTQ3YzBhXkEyXkFqcGc@._V1_.jpg",
+  "title": "Dracula",
+  "year": 1992
  },
  "bridge of spies||": {
   "checked": "2026-11-15T10:47:38",
@@ -2708,7 +2732,7 @@
   "checked": "2026-11-24T09:02:09"
  },
  "four|2026|aiyeola,akindele,arukwe": {
-  "checked": "2026-11-28T09:05:58"
+  "checked": "2026-12-05T10:57:05"
  },
  "fox under a pink moon|2026|oskouei": {
   "checked": "2026-11-10T09:02:23",
@@ -2943,6 +2967,9 @@
  "godzilla minus zero minus color|2026|": {
   "checked": "2026-12-03T08:55:12"
  },
+ "godzilla minus zero minus color|2026|hamabe,kamiki,tanaka,yamazaki": {
+  "checked": "2026-12-05T10:57:06"
+ },
  "godzilla minus zero|2026|hamabe,kamiki,tanaka,yamazaki": {
   "checked": "2026-10-22T22:26:26",
   "imdb": "tt34384661",
@@ -2987,6 +3014,13 @@
   "poster": null,
   "title": "We, the Hated",
   "year": 2026
+ },
+ "gremlins||": {
+  "checked": "2026-12-05T10:57:11",
+  "imdb": "tt0087363",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYmMzMmIxNzYtYjk3OS00NjBiLTkxNDQtODU3ZDNjN2RiMTIxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Gremlins",
+  "year": 1984
  },
  "grinch|2021|cumberbatch,mosier,seely,williams": {
   "checked": "2026-11-28T09:06:00",
@@ -3496,6 +3530,13 @@
  },
  "how the grinch stole||": {
   "checked": "2026-12-02T09:02:43"
+ },
+ "how to feed a dictator|2026|neel": {
+  "checked": "2026-12-05T10:57:08",
+  "imdb": "tt35048004",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTE4YzNkZWUtMGM2Zi00NjI4LTljOWEtZjhlZDE4ZTA0ZThiXkEyXkFqcGc@._V1_.jpg",
+  "title": "How to Feed a Dictator",
+  "year": 2026
  },
  "how to make gravy||": {
   "checked": "2026-11-29T11:08:54",
@@ -5106,6 +5147,13 @@
   "title": "The Nightmare Before Christmas",
   "year": 1993
  },
+ "nightmare before christmas|2026|elfman,hara,reubens,selick": {
+  "checked": "2026-12-05T10:57:08",
+  "imdb": "tt0107688",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmYxOTAzZWYtOGI3Yi00ODc3LTk5ZjYtZTY0MzVkZTg3YmRiXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Nightmare Before Christmas",
+  "year": 1993
+ },
  "nmixx 1st world tour ep 1 zero frontier live|2026|bae,oh": {
   "checked": "2026-11-24T09:02:08"
  },
@@ -5290,6 +5338,13 @@
   "imdb": "tt37853455",
   "poster": "https://m.media-amazon.com/images/M/MV5BM2ZlYTQ2YmUtZTNlNy00OGI0LWFmNjctN2MyNjYzNjAzNjliXkEyXkFqcGc@._V1_.jpg",
   "title": "One Night Only",
+  "year": 2026
+ },
+ "only living pickpocket in new york|2027|buscemi,curtis,segan,turturro": {
+  "checked": "2026-12-05T10:57:07",
+  "imdb": "tt36482679",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODc3NTVjOGMtMzVjYy00NzQ0LTg3MmYtODg3NzljMzNlOTJmXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Only Living Pickpocket in New York",
   "year": 2026
  },
  "onwards and sideways|2026|byrne,dolan,linney,madden": {
@@ -6279,6 +6334,13 @@
  "santa contest|2026|bardon,han,sun,yantzi": {
   "checked": "2026-11-29T11:08:41"
  },
+ "santiago the camino therapy|2026|berre,doutey,lamy,samuell": {
+  "checked": "2026-12-05T10:57:06",
+  "imdb": "tt39814688",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTczZmMxMzctOTY4Ny00OWU4LWExYzYtMWVmYWZlMTdiNGMyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Santiago: The Camino Therapy",
+  "year": 2026
+ },
  "santosh 2025 from short to long form||": {
   "checked": "2026-11-02T16:59:02"
  },
@@ -6688,7 +6750,7 @@
   "year": 2025
  },
  "snowmantm and the snowmantm and the snowdog|2026|": {
-  "checked": "2026-11-28T09:05:58"
+  "checked": "2026-12-05T10:57:05"
  },
  "snuff bottle connection the hot the cool and the vicious||": {
   "checked": "2026-11-28T09:06:02",
@@ -6806,6 +6868,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BZTQyNjk2NmUtZWZlYi00ZDY4LWExYzgtNDY1ZGY3YTA2NDhlXkEyXkFqcGc@._V1_.jpg",
   "title": "Steps",
   "year": 2026
+ },
+ "stick man||": {
+  "checked": "2026-12-05T10:57:13",
+  "imdb": "tt5095510",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDQxMjAzMTYzNl5BMl5BanBnXkFtZTgwMDIwNDc1NzE@._V1_.jpg",
+  "title": "Stick Man",
+  "year": 2015
  },
  "stray kids world tour run it live viewing|2026|chan,entertainment,kids,know": {
   "checked": "2026-11-02T09:01:16",
@@ -7109,7 +7178,7 @@
   "year": 2026
  },
  "tours of the duke of york s||": {
-  "checked": "2026-11-27T17:24:50"
+  "checked": "2026-12-05T10:57:11"
  },
  "traces of justice mandarin|2026|chen,li,xuejian,zhang": {
   "checked": "2026-11-12T09:02:17"
@@ -7788,6 +7857,14 @@
    "science fiction film"
   ],
   "released": "1983-02-04"
+ },
+ "wd|tt0087363": {
+  "genres": [
+   "monster film",
+   "Christmas film",
+   "comedy horror film"
+  ],
+  "released": "1984-06-08"
  },
  "wd|tt0088323": {
   "genres": [
@@ -8529,6 +8606,18 @@
    "action comedy film"
   ],
   "released": "2004-02-10"
+ },
+ "wd|tt0373469": {
+  "genres": [
+   "comedy film",
+   "action film",
+   "film noir",
+   "neo-noir",
+   "mystery film",
+   "buddy cop film",
+   "Christmas film"
+  ],
+  "released": "2005-01-01"
  },
  "wd|tt0382932": {
   "genres": [
@@ -9996,6 +10085,10 @@
   ],
   "released": "2025-01-01"
  },
+ "wd|tt35048004": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt35233952": {
   "genres": [
    "anthology film"
@@ -10150,6 +10243,12 @@
    "drama film"
   ],
   "released": "2026-10-02"
+ },
+ "wd|tt36482679": {
+  "genres": [
+   "crime film"
+  ],
+  "released": "2026-01-27"
  },
  "wd|tt36563084": {
   "genres": [],
@@ -10664,6 +10763,13 @@
   "genres": [],
   "released": null
  },
+ "wd|tt39814688": {
+  "genres": [
+   "comedy film",
+   "drama film"
+  ],
+  "released": "2026-03-25"
+ },
  "wd|tt40054398": {
   "genres": [],
   "released": null
@@ -11032,6 +11138,15 @@
  "wd|tt50542289": {
   "genres": [],
   "released": null
+ },
+ "wd|tt5095510": {
+  "genres": [
+   "adventure film",
+   "family film",
+   "children's film",
+   "Christmas film"
+  ],
+  "released": "2015-01-01"
  },
  "wd|tt50998385": {
   "genres": [],
