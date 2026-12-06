@@ -23,6 +23,9 @@
   "title": "2001: A Space Odyssey",
   "year": 1968
  },
+ "2026 2027 and team concert tour mark on you|2026|ej,fuma,k": {
+  "checked": "2026-12-06T09:57:55"
+ },
  "2026 classic secret screaming|2026|": {
   "checked": "2026-10-30T09:01:49"
  },
@@ -529,6 +532,9 @@
  },
  "bar trash presents accion mutante||": {
   "checked": "2026-11-30T20:09:04"
+ },
+ "basement comedy club||": {
+  "checked": "2026-12-06T09:57:57"
  },
  "battle of chile part 1|2023|guzman": {
   "checked": "2026-10-22T22:26:27"
@@ -4918,6 +4924,13 @@
  "muppet christmas carol 35mm|2026|caine,henson,mackintosh,oz": {
   "checked": "2026-11-29T11:08:51"
  },
+ "muppet christmas carol mulled wine and festive cakes||": {
+  "checked": "2026-12-06T09:57:56",
+  "imdb": "tt0104940",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTIwOTAyMDgtNTY1Zi00ZWMyLWFjMjAtNjI5YWIyOTE2NDJhXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Muppet Christmas Carol",
+  "year": 1992
+ },
  "muppet christmas carol|2022|caine,henson,mackintosh,oz": {
   "checked": "2026-11-24T09:02:16",
   "imdb": "tt0104940",
@@ -5396,6 +5409,13 @@
   "title": "Oppenheimer",
   "year": 2023
  },
+ "orwell 2 2 5|2026|lewis,peck": {
+  "checked": "2026-12-06T09:57:54",
+  "imdb": "tt27052428",
+  "poster": "https://m.media-amazon.com/images/M/MV5BY2RlMjExY2ItNGEwYy00YzBmLWE1YzQtZjUyNzQwN2E2Yjk3XkEyXkFqcGc@._V1_.jpg",
+  "title": "Orwell: 2+2=5",
+  "year": 2025
+ },
  "other mommy|2026|chastain,clark,duplass,savage": {
   "checked": "2026-10-22T22:26:28",
   "imdb": "tt36586020",
@@ -5689,6 +5709,13 @@
  },
  "polar express|2026|deezen,gaye,hanks,zemeckis": {
   "checked": "2026-11-24T09:02:03",
+  "imdb": "tt0338348",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTM1NTU0NTE4MV5BMl5BanBnXkFtZTcwMTQ0MjEzMw@@._V1_.jpg",
+  "title": "The Polar Express",
+  "year": 2004
+ },
+ "polar express||": {
+  "checked": "2026-12-06T09:57:55",
   "imdb": "tt0338348",
   "poster": "https://m.media-amazon.com/images/M/MV5BMTM1NTU0NTE4MV5BMl5BanBnXkFtZTcwMTQ0MjEzMw@@._V1_.jpg",
   "title": "The Polar Express",
@@ -6859,6 +6886,13 @@
   "title": "The SpongeBob Movie: Search for SquarePants",
   "year": 2025
  },
+ "steal this story please|2026|lessin": {
+  "checked": "2026-12-06T09:57:53",
+  "imdb": "tt36748956",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjUzNjM2ZWMtOTViNC00MTQ0LTgzNDgtNmMxYjFlMTljOWViXkEyXkFqcGc@._V1_.jpg",
+  "title": "Steal This Story, Please!",
+  "year": 2025
+ },
  "steel on film|2026|": {
   "checked": "2026-11-04T09:02:21"
  },
@@ -7359,6 +7393,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BNTRjZDY3YWItOWMyYS00Y2JjLTk1ZDItNTFiYzc5M2U3OTM0XkEyXkFqcGc@._V1_.jpg",
   "title": "We Met at Grossinger's",
   "year": 2025
+ },
+ "union town|2026|kopple": {
+  "checked": "2026-12-06T09:57:54",
+  "imdb": "tt40792103",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYWNkN2E4MWYtZGYxOC00MTAxLWJkNjAtNDMzNDZjZTNkYTVjXkEyXkFqcGc@._V1_.jpg",
+  "title": "Union Town",
+  "year": 2026
  },
  "university of cambridge the battle of algiers||": {
   "checked": "2026-10-23T09:02:23",
@@ -9388,6 +9429,12 @@
   ],
   "released": "2026-10-02"
  },
+ "wd|tt27052428": {
+  "genres": [
+   "documentary film"
+  ],
+  "released": "2025-05-17"
+ },
  "wd|tt2709692": {
   "genres": [
    "comedy film",
@@ -10275,6 +10322,14 @@
    "romance film"
   ],
   "released": "2025-08-15"
+ },
+ "wd|tt36748956": {
+  "genres": [
+   "historical film",
+   "biographical film",
+   "documentary film"
+  ],
+  "released": "2026-05-10"
  },
  "wd|tt3682448": {
   "genres": [
