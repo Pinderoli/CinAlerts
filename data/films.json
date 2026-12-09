@@ -791,7 +791,7 @@
   "year": 2017
  },
  "blockhead and microbudget workshop|2026|": {
-  "checked": "2026-12-01T09:01:55"
+  "checked": "2026-12-09T09:01:41"
  },
  "blockhead microbudget feature workshop||": {
   "checked": "2026-10-28T09:01:51",
@@ -947,10 +947,10 @@
   "checked": "2026-11-18T16:23:00"
  },
  "cantona flower of evil|2026|beckham,cantona,ferguson,nicholas": {
-  "checked": "2026-12-02T04:17:08"
+  "checked": "2026-12-09T09:01:38"
  },
  "cantona flower of evil|2026|tryhorn": {
-  "checked": "2026-12-02T04:17:08"
+  "checked": "2026-12-09T09:01:42"
  },
  "carmen|2026|gonzalez,jackson,michieletto,thomas": {
   "checked": "2026-11-28T09:06:00"
@@ -1757,7 +1757,10 @@
   "year": 2026
  },
  "conferencing 2 hour|2021|": {
-  "checked": "2026-12-01T09:01:53"
+  "checked": "2026-12-09T09:01:33"
+ },
+ "conferencing 3 hour|2021|": {
+  "checked": "2026-12-09T09:01:40"
  },
  "conferencing 4 hour|2021|": {
   "checked": "2026-11-04T09:02:20"
@@ -2032,7 +2035,7 @@
   "checked": "2026-10-30T09:01:48"
  },
  "disney s hexed|2026|foster,fry,steinfeld,veerasunthorn": {
-  "checked": "2026-12-02T04:17:06"
+  "checked": "2026-12-09T09:01:41"
  },
  "disney s hexed|2026|foster,jones,ullman,veerasunthorn": {
   "checked": "2026-11-14T09:32:58"
@@ -2616,6 +2619,13 @@
   "title": "Family Boy",
   "year": 2026
  },
+ "family boy|2026|aruldoss,manickam,suthakaran": {
+  "checked": "2026-12-09T09:01:34",
+  "imdb": "tt50463904",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZWQ1OWVhNzEtMzkzZi00ZjM1LTkzMTItMTAwMzUzYTA3N2Q5XkEyXkFqcGc@._V1_.jpg",
+  "title": "Family Boy",
+  "year": 2026
+ },
  "fast and the furious|2026|cohen,diesel,levine,walker": {
   "checked": "2026-12-01T09:01:51",
   "imdb": "tt0232500",
@@ -3165,6 +3175,13 @@
   "title": "Gursheed Mohamad Singh",
   "year": 2026
  },
+ "gursheed mohamad singh|2026|gill,singh,sodhi,solanki": {
+  "checked": "2026-12-09T09:01:36",
+  "imdb": "tt43657968",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmViMzUxMmYtNjkwNi00OWIyLWJkYjMtOTFjMWI0YWIxZTUyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Gursheed Mohamad Singh",
+  "year": 2026
+ },
  "hadestown the musical|2026|carney,gray,shields,sullivan": {
   "checked": "2026-10-22T22:26:27",
   "imdb": "tt36307021",
@@ -3363,6 +3380,13 @@
  },
  "hello kadhal|2026|arya,chaitanya,muraly,vimal": {
   "checked": "2026-12-04T09:14:24",
+  "imdb": "tt39164868",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjZjMmNmZDktODExYS00OTNjLWFlMmYtZjMwOTdkODFkYTAyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Hello Kadhal",
+  "year": 2026
+ },
+ "hello kadhal|2026|jayaprakash,muraly,sharma,venkat": {
+  "checked": "2026-12-09T09:01:37",
   "imdb": "tt39164868",
   "poster": "https://m.media-amazon.com/images/M/MV5BNjZjMmNmZDktODExYS00OTNjLWFlMmYtZjMwOTdkODFkYTAyXkEyXkFqcGc@._V1_.jpg",
   "title": "Hello Kadhal",
@@ -4139,6 +4163,13 @@
   "title": "Kabhi Khushi Kabhie Gham...",
   "year": 2001
  },
+ "kabhi khushi kabhie gham|2026|bachchan,johar,khan": {
+  "checked": "2026-12-09T09:01:35",
+  "imdb": "tt0248126",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2MyZGVhNmMtY2JkNy00ZmIzLTkwOGItY2NiM2MyOGMxODkzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Kabhi Khushi Kabhie Gham...",
+  "year": 2001
+ },
  "kaledu nelaukiant|2026|butkus,cipkus,delininkaityte,vidmantas": {
   "checked": "2026-11-22T10:17:50",
   "imdb": "tt45116436",
@@ -4632,10 +4663,18 @@
   "checked": "2026-12-02T09:02:42"
  },
  "maatrubhumi may war rest in peace|2026|khan,lakhia,rishi,singh": {
-  "checked": "2026-12-01T09:01:55"
+  "checked": "2026-12-09T09:01:42",
+  "imdb": "tt27610832",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDk3ODA3NjAtZTJmOS00ZmRlLWI2ZjItMDUyNDZjOTNiM2YxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Maatrubhumi: May War Rest in Peace",
+  "year": 2026
  },
  "maatrubhumi may war rest in peace|2026|khan,lakhia,singh": {
-  "checked": "2026-12-01T09:01:48"
+  "checked": "2026-12-09T09:01:32",
+  "imdb": "tt27610832",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNDk3ODA3NjAtZTJmOS00ZmRlLWI2ZjItMDUyNDZjOTNiM2YxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Maatrubhumi: May War Rest in Peace",
+  "year": 2026
  },
  "mad world donnie darko||": {
   "checked": "2026-10-30T09:02:05"
@@ -4677,6 +4716,13 @@
  },
  "makkal kaavalan|2026|abdusamad,chandrasekhar,kumar,muthusamy": {
   "checked": "2026-12-07T09:01:34",
+  "imdb": "tt43748976",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYjBmODNmN2MtNWViOC00YWU5LWFkMWItZmU5ODM4ZGZhMDZiXkEyXkFqcGc@._V1_.jpg",
+  "title": "Makkal Kaavalan",
+  "year": 2026
+ },
+ "makkal kaavalan|2026|chandrasekhar,kumar,manikandan,sripada": {
+  "checked": "2026-12-09T09:01:34",
   "imdb": "tt43748976",
   "poster": "https://m.media-amazon.com/images/M/MV5BYjBmODNmN2MtNWViOC00YWU5LWFkMWItZmU5ODM4ZGZhMDZiXkEyXkFqcGc@._V1_.jpg",
   "title": "Makkal Kaavalan",
@@ -5024,6 +5070,13 @@
  "mr bhaarath tamil|2026|balraj,niranjan,saravanan,viswanathan": {
   "checked": "2026-12-08T09:01:49"
  },
+ "mr bhaarath|2026|niranjan,pradeep,saravanan,viswanathan": {
+  "checked": "2026-12-09T09:01:34",
+  "imdb": "tt35063806",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNWUyMDhlZjctYWFjMS00OGJhLTllYTUtNjIwNmMwYjNmMDFkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Mr Bhaarath",
+  "year": 2026
+ },
  "mr bharath|2026|balraj,niranjan,saravanan,viswanathan": {
   "checked": "2026-12-08T09:01:45"
  },
@@ -5049,7 +5102,7 @@
   "year": 2001
  },
  "muppet christmas carol 35mm|2026|caine,henson,mackintosh,oz": {
-  "checked": "2026-11-29T11:08:51"
+  "checked": "2026-12-09T09:01:42"
  },
  "muppet christmas carol mulled wine and festive cakes||": {
   "checked": "2026-12-06T09:57:56",
@@ -5331,6 +5384,9 @@
   "title": "Nuisance Bear",
   "year": 2026
  },
+ "nutcracker|2025|clarke,hay,magri,politi": {
+  "checked": "2026-12-09T09:01:43"
+ },
  "nutcracker|2026|clarke,hay,magri": {
   "checked": "2026-12-03T08:55:12"
  },
@@ -5489,6 +5545,13 @@
  },
  "onslaught|2026|arjona,hall,stevens,wingard": {
   "checked": "2026-12-08T09:01:49",
+  "imdb": "tt32268691",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTNkNGZjOWItNTQ1Yy00ZGE4LWFhOTUtNmQyNDk1OTNkMTljXkEyXkFqcGc@._V1_.jpg",
+  "title": "Onslaught",
+  "year": 2026
+ },
+ "onslaught|2026|arjona,pereira,starkey,wingard": {
+  "checked": "2026-12-09T09:01:33",
   "imdb": "tt32268691",
   "poster": "https://m.media-amazon.com/images/M/MV5BYTNkNGZjOWItNTQ1Yy00ZGE4LWFhOTUtNmQyNDk1OTNkMTljXkEyXkFqcGc@._V1_.jpg",
   "title": "Onslaught",
@@ -5778,6 +5841,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BZTNhMzlmODktMjRmMy00OGI4LWFhNzUtNjJkZjRmZmUyZmQ4XkEyXkFqcGc@._V1_.jpg",
   "title": "Peppa Pig: Festival of Fun",
   "year": 2019
+ },
+ "persona|2026|andersson,bergman,krook,ullmann": {
+  "checked": "2026-12-09T09:01:39",
+  "imdb": "tt0060827",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTRhNzkzMDktZDNlNi00MDIwLWFiNjAtNTlmYjZjYWZlMTEzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Persona",
+  "year": 1966
  },
  "persona||": {
   "checked": "2026-12-02T04:17:08",
@@ -6199,7 +6269,7 @@
   "checked": "2026-11-09T09:01:34"
  },
  "ramayana malayalam|2026|dubey,kapoor,pallavi,tiwari": {
-  "checked": "2026-11-26T09:02:02"
+  "checked": "2026-12-09T09:01:39"
  },
  "ramayana rise of a legend directors cut|2026|kapoor,pallavi,tiwari,yash": {
   "checked": "2026-12-07T20:42:08"
@@ -6328,6 +6398,13 @@
  },
  "relaxed shaun the sheep the beast of mossy bottom||": {
   "checked": "2026-11-09T09:02:13"
+ },
+ "replica|2026|liang": {
+  "checked": "2026-12-09T09:01:42",
+  "imdb": "tt39949892",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYmM1YmNlNDctYjE3OC00YTU4LWE3YTctMzRkOGQxYzkxYWE0XkEyXkFqcGc@._V1_.jpg",
+  "title": "Replica",
+  "year": 2026
  },
  "resident evil|2026|abrams,cherry,cregger,hauser": {
   "checked": "2026-10-22T22:26:28",
@@ -6806,6 +6883,9 @@
  "sindure jatra nepali|2026|": {
   "checked": "2026-12-08T09:01:49"
  },
+ "sindure jatra nepali|2026|baraili,baral,neupane,poudel": {
+  "checked": "2026-12-09T09:01:43"
+ },
  "sindure jatra|2026|baraili,baral,neupane,poudel": {
   "checked": "2026-12-08T09:01:44",
   "imdb": "tt50694441",
@@ -7134,6 +7214,9 @@
   "title": "Summer Holidays",
   "year": 2026
  },
+ "sundure jatra|2026|baraili,baral,neupane,poudel": {
+  "checked": "2026-12-09T09:01:37"
+ },
  "sunrise on the reaping sunrise event screening|2026|culkin,hawke,lawrence,zada": {
   "checked": "2026-11-09T09:01:39"
  },
@@ -7302,6 +7385,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BNGVjMTMxZTQtMmVlNy00YmI0LWJjMDUtYTgyZWU1Njg5ZGRiXkEyXkFqcGc@._V1_.jpg",
   "title": "The Third Man",
   "year": 1949
+ },
+ "this symphony may contain hope|2026|absolutely,amma,mangat,raye": {
+  "checked": "2026-12-09T09:01:42",
+  "imdb": "tt51436666",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTZlMzE5ODItOGMxNy00MWZmLTg2ODgtNzc2MDRhNjg1ZjExXkEyXkFqcGc@._V1_.jpg",
+  "title": "THIS SYMPHONY MAY CONTAIN HOPE.",
+  "year": 2026
  },
  "this symphony may contain hope|2026|mangat,raye": {
   "checked": "2026-11-30T20:08:59",
@@ -9703,6 +9793,19 @@
   ],
   "released": "2023-01-01"
  },
+ "wd|tt27610832": {
+  "genres": [
+   "drama film",
+   "war film",
+   "war drama",
+   "historical drama film",
+   "thriller film",
+   "action thriller",
+   "historical film",
+   "action film"
+  ],
+  "released": "2026-12-04"
+ },
  "wd|tt27613895": {
   "genres": [
    "comedy film",
@@ -10357,6 +10460,10 @@
   "released": "2025-01-01"
  },
  "wd|tt35048004": {
+  "genres": [],
+  "released": null
+ },
+ "wd|tt35063806": {
   "genres": [],
   "released": null
  },
@@ -11048,6 +11155,10 @@
    "drama film"
   ],
   "released": "2026-03-25"
+ },
+ "wd|tt39949892": {
+  "genres": [],
+  "released": null
  },
  "wd|tt40054398": {
   "genres": [],
