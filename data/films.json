@@ -1773,7 +1773,7 @@
   "year": 1974
  },
  "cosmic samson malayalam|2026|joseph,pradeep,puthren,salim": {
-  "checked": "2026-12-02T09:02:39"
+  "checked": "2026-12-10T09:01:47"
  },
  "cosmic samson|2026|george,jithu,joseph,pradeep": {
   "checked": "2026-11-24T09:02:17",
@@ -2374,7 +2374,7 @@
   "year": 2026
  },
  "eetha hindi|2026|hooda,joshi,kapoor,utekar": {
-  "checked": "2026-12-02T09:02:41"
+  "checked": "2026-12-10T09:01:46"
  },
  "eetha|2026|hooda,joshi,kapoor,utekar": {
   "checked": "2026-12-01T09:01:55",
@@ -2693,7 +2693,7 @@
   "year": 2026
  },
  "festive fun with peppa|2026|": {
-  "checked": "2026-12-03T08:55:13"
+  "checked": "2026-12-10T09:01:42"
  },
  "filipinana|2026|agoto,guzman,hooshmand,manuel": {
   "checked": "2026-11-17T16:51:19",
@@ -3040,7 +3040,7 @@
   "year": 2023
  },
  "godzilla minus zero minus color|2026|": {
-  "checked": "2026-12-03T08:55:12"
+  "checked": "2026-12-10T09:01:41"
  },
  "godzilla minus zero minus color|2026|hamabe,kamiki,tanaka,yamazaki": {
   "checked": "2026-12-05T10:57:06"
@@ -3143,7 +3143,7 @@
   "year": 2006
  },
  "gunmaaster g9 hindi|2026|datt,deshmukh,hashmi,kaur": {
-  "checked": "2026-12-02T09:02:39"
+  "checked": "2026-12-10T09:01:45"
  },
  "gunmaaster g9|2026|datt,deshmukh,hashmi,khurana": {
   "checked": "2026-11-24T09:02:17",
@@ -4156,8 +4156,50 @@
   "title": "Josephine",
   "year": 2026
  },
+ "jumanji open world|2026|black,gillan,johnson,kasdan": {
+  "checked": "2026-12-10T09:01:41",
+  "imdb": "tt26735127",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Jumanji: Open World",
+  "year": 2026
+ },
+ "jumanji open world|2026|black,hart,johnson,kasdan": {
+  "checked": "2026-12-10T09:01:43",
+  "imdb": "tt26735127",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Jumanji: Open World",
+  "year": 2026
+ },
+ "jumanji open world|2026|gillan,hart,johnson,kasdan": {
+  "checked": "2026-12-10T09:01:41",
+  "imdb": "tt26735127",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Jumanji: Open World",
+  "year": 2026
+ },
+ "jumanji open world|2026|hinkle,kasdan,morris,neuwirth": {
+  "checked": "2026-12-10T09:01:41",
+  "imdb": "tt26735127",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Jumanji: Open World",
+  "year": 2026
+ },
+ "jumanji open world||": {
+  "checked": "2026-12-10T09:01:47",
+  "imdb": "tt26735127",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Jumanji: Open World",
+  "year": 2026
+ },
  "kabhi khushi kabhie gham|2026|bachchan,devgn,johar,khan": {
   "checked": "2026-12-08T09:01:46",
+  "imdb": "tt0248126",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2MyZGVhNmMtY2JkNy00ZmIzLTkwOGItY2NiM2MyOGMxODkzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Kabhi Khushi Kabhie Gham...",
+  "year": 2001
+ },
+ "kabhi khushi kabhie gham|2026|bachchan,johar,kapoor,khan": {
+  "checked": "2026-12-10T09:01:46",
   "imdb": "tt0248126",
   "poster": "https://m.media-amazon.com/images/M/MV5BN2MyZGVhNmMtY2JkNy00ZmIzLTkwOGItY2NiM2MyOGMxODkzXkEyXkFqcGc@._V1_.jpg",
   "title": "Kabhi Khushi Kabhie Gham...",
@@ -4660,7 +4702,7 @@
   "year": 2018
  },
  "maatrubhumi may war rest in peace hindi|2026|khan,lakhia,singh": {
-  "checked": "2026-12-02T09:02:42"
+  "checked": "2026-12-10T09:01:44"
  },
  "maatrubhumi may war rest in peace|2026|khan,lakhia,rishi,singh": {
   "checked": "2026-12-09T09:01:42",
@@ -4860,7 +4902,7 @@
   "year": 2026
  },
  "mayan malayalam|2026|gopinath,jayasurya,jose,raj": {
-  "checked": "2026-12-02T09:02:37"
+  "checked": "2026-12-10T09:01:43"
  },
  "mayan|2026|": {
   "checked": "2026-12-01T09:01:49",
@@ -4870,7 +4912,7 @@
   "year": 2024
  },
  "mayan|2026|gopinath,jayasurya,jose,raj": {
-  "checked": "2026-12-02T09:02:37"
+  "checked": "2026-12-10T09:01:41"
  },
  "medicinema the cat in the hat||": {
   "checked": "2026-11-23T19:11:25"
@@ -5388,10 +5430,10 @@
   "checked": "2026-12-09T09:01:43"
  },
  "nutcracker|2026|clarke,hay,magri": {
-  "checked": "2026-12-03T08:55:12"
+  "checked": "2026-12-10T09:01:41"
  },
  "nutcracker|2026|clarke,hay,magri,wright": {
-  "checked": "2026-12-03T08:55:13"
+  "checked": "2026-12-10T09:01:42"
  },
  "nutcracker|2026|hay,nakao,tsembenhoi": {
   "checked": "2026-12-04T09:14:23"
@@ -6196,7 +6238,7 @@
   "checked": "2026-10-27T09:13:37"
  },
  "przepis na swieta polish|2026|jastrzebska,mietielica,niec,stramowski": {
-  "checked": "2026-12-02T09:02:38"
+  "checked": "2026-12-10T09:01:44"
  },
  "przepis na swieta the perfect holiday recipe|2026|jastrzebska,mietielica,niec,stramowski": {
   "checked": "2026-12-03T09:01:24"
@@ -7092,7 +7134,7 @@
   "checked": "2026-11-21T09:42:15"
  },
  "spider man brand new brand new day|2026|batalon,cretton,sink,tillman": {
-  "checked": "2026-12-02T09:02:36"
+  "checked": "2026-12-10T09:01:41"
  },
  "spider man brand new brand new day|2026|bernthal,cretton,holland,zendaya": {
   "checked": "2026-12-05T16:17:33"
@@ -7754,7 +7796,7 @@
   "year": 1983
  },
  "vinyl sisters||": {
-  "checked": "2026-12-03T08:55:14"
+  "checked": "2026-12-10T09:01:47"
  },
  "violent night 2|2026|bell,harbour,harris,wirkola": {
   "checked": "2026-11-25T17:55:35",
@@ -7778,7 +7820,7 @@
   "year": 1961
  },
  "vrushakarma telugu|2026|akkineni,chaudhary,dandu,jayaram": {
-  "checked": "2026-12-02T09:02:42"
+  "checked": "2026-12-10T09:01:46"
  },
  "vrushakarma|2026|akkineni,chaudhary,dandu,jayaram": {
   "checked": "2026-11-24T09:02:10",
@@ -9703,6 +9745,13 @@
    "psychological horror film"
   ],
   "released": "2026-05-07"
+ },
+ "wd|tt26735127": {
+  "genres": [
+   "comedy film",
+   "adventure film"
+  ],
+  "released": "2026-12-23"
  },
  "wd|tt26743210": {
   "genres": [
@@ -11774,10 +11823,10 @@
   "checked": "2026-11-21T09:42:16"
  },
  "we are born good cantonese|2026|chung,pang,yeung": {
-  "checked": "2026-12-02T09:02:42"
+  "checked": "2026-12-10T09:01:46"
  },
  "we are born good cantonese|2026|pang,yeung,ying,yip": {
-  "checked": "2026-12-02T09:02:35"
+  "checked": "2026-12-10T09:01:40"
  },
  "we are born good|2026|chuen,chung,pang,yeung": {
   "checked": "2026-12-01T09:01:58",
@@ -12077,7 +12126,7 @@
   "year": 2026
  },
  "yeh prem mol liya hindi|2026|barjatya,kher,khurrana,sharvari": {
-  "checked": "2026-12-02T09:02:40"
+  "checked": "2026-12-10T09:01:46"
  },
  "yeh prem mol liya|2026|barjatya,kher,khurrana,wagh": {
   "checked": "2026-11-24T09:02:17",
