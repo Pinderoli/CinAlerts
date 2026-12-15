@@ -14,7 +14,7 @@
   "year": 2026
  },
  "2 aile arasnda|2026|acktan,evgar,gunaydn,yakut": {
-  "checked": "2026-12-07T09:01:30"
+  "checked": "2026-12-15T09:03:08"
  },
  "2001 a space odyssey|2018|dullea,kubrick,lockwood,sylvester": {
   "checked": "2026-11-25T09:00:56",
@@ -477,6 +477,13 @@
  },
  "athimanoharam malayalam|2026|jagadish,jasmine,mohanlal,moorthy": {
   "checked": "2026-12-11T12:36:57"
+ },
+ "athimanoharam|2026|jasmine,jayan,moorthy,siddique": {
+  "checked": "2026-12-15T09:03:09",
+  "imdb": "tt37539458",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTQ2ZmY3MjEtMmE2OC00MWI5LTgxYWUtNWRjYjRlYmMwMTcxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Athimanoharam",
+  "year": 2026
  },
  "audrey niffenegger in conversation broadcast||": {
   "checked": "2026-10-22T22:26:33"
@@ -1837,6 +1844,13 @@
   "title": "Coward",
   "year": 2026
  },
+ "coward||": {
+  "checked": "2026-12-15T09:03:18",
+  "imdb": "tt39328391",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODZiNjNmNWMtNTIxNy00OTcwLThjYjQtMTQ1ZmVmZTgyODU5XkEyXkFqcGc@._V1_.jpg",
+  "title": "Coward",
+  "year": 2026
+ },
  "coyote vs acme|2026|bell,cena,condor,green": {
   "checked": "2026-10-22T22:26:26",
   "imdb": "tt1756855",
@@ -1877,6 +1891,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BODM4ZGM3NDUtODUwYS00ODg1LWI0ZmEtMWVlYmRlM2NkOTcyXkEyXkFqcGc@._V1_.jpg",
   "title": "The Cycle of Love",
   "year": 2025
+ },
+ "dada|2026|aggarwal,balakrishna,dutt,malineni": {
+  "checked": "2026-12-15T09:03:09",
+  "imdb": "tt36578708",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmIzYWVkYmYtNWU2OC00MTZjLWFkNWItZWNlYzg5N2RiZDE0XkEyXkFqcGc@._V1_.jpg",
+  "title": "Dada",
+  "year": 2026
  },
  "dada|2026|aggarwal,malineni,manoj,nbk": {
   "checked": "2026-12-11T12:36:56",
@@ -2305,7 +2326,7 @@
   "checked": "2026-10-30T09:02:00"
  },
  "dune part one reissue|2026|chalamet,ferguson,isaac,villeneuve": {
-  "checked": "2026-12-07T09:01:34"
+  "checked": "2026-12-15T09:03:13"
  },
  "dune part one||": {
   "checked": "2026-12-15T03:28:19"
@@ -2339,7 +2360,7 @@
   "year": 2026
  },
  "dune part two reissue|2026|chalamet,ferguson,villeneuve,zendaya": {
-  "checked": "2026-12-07T09:01:33"
+  "checked": "2026-12-15T09:03:11"
  },
  "dune part two|2024|chalamet,ferguson,villeneuve,zendaya": {
   "checked": "2026-12-01T09:01:57",
@@ -2678,7 +2699,7 @@
   "year": 2025
  },
  "family boy tamil|2026|manickam,nambiar,suthakaran": {
-  "checked": "2026-12-08T09:01:48"
+  "checked": "2026-12-15T09:03:17"
  },
  "family boy|2026|aruldoss,manickam,nambiar": {
   "checked": "2026-12-08T09:01:45",
@@ -3248,7 +3269,7 @@
   "checked": "2026-10-22T22:26:28"
  },
  "gursheed mohamad singh punjabi|2026|gill,singh,sodhi,solanki": {
-  "checked": "2026-12-08T09:01:48"
+  "checked": "2026-12-15T09:03:17"
  },
  "gursheed mohamad singh|2026|aujla,baani,barnala,gill": {
   "checked": "2026-12-08T09:01:45",
@@ -4801,6 +4822,20 @@
   "title": "Love Actually",
   "year": 2003
  },
+ "love bite|2026|das,santhanam,surrao,xavier": {
+  "checked": "2026-12-15T09:03:09",
+  "imdb": "tt42480032",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzNlYWJlNjYtMzk0NS00YjcyLThlZDYtMDRkYjkyMmJiYzZmXkEyXkFqcGc@._V1_.jpg",
+  "title": "Love Bite",
+  "year": 2026
+ },
+ "love bite|2026|muthukumar,santhanam,surrao,xavier": {
+  "checked": "2026-12-15T09:03:15",
+  "imdb": "tt42480032",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYzNlYWJlNjYtMzk0NS00YjcyLThlZDYtMDRkYjkyMmJiYzZmXkEyXkFqcGc@._V1_.jpg",
+  "title": "Love Bite",
+  "year": 2026
+ },
  "lpff 2026 chronicles from the siege|2026|alkhatib": {
   "checked": "2026-11-10T09:02:24",
   "imdb": "tt34734549",
@@ -5251,7 +5286,7 @@
   "year": 2026
  },
  "mr bhaarath tamil|2026|balraj,niranjan,saravanan,viswanathan": {
-  "checked": "2026-12-08T09:01:49"
+  "checked": "2026-12-15T09:03:18"
  },
  "mr bhaarath|2026|niranjan,pradeep,saravanan,viswanathan": {
   "checked": "2026-12-09T09:01:34",
@@ -5261,7 +5296,7 @@
   "year": 2026
  },
  "mr bharath|2026|balraj,niranjan,saravanan,viswanathan": {
-  "checked": "2026-12-08T09:01:45"
+  "checked": "2026-12-15T09:03:13"
  },
  "mrs harris goes to paris||": {
   "checked": "2026-10-22T22:26:33",
@@ -5518,6 +5553,13 @@
  },
  "nightmare before christmas|2023|elfman,hara,sarandon,selick": {
   "checked": "2026-11-24T09:02:16",
+  "imdb": "tt0107688",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmYxOTAzZWYtOGI3Yi00ODc3LTk5ZjYtZTY0MzVkZTg3YmRiXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Nightmare Before Christmas",
+  "year": 1993
+ },
+ "nightmare before christmas|2025|hara,hickey,sarandon,selick": {
+  "checked": "2026-12-15T09:03:15",
   "imdb": "tt0107688",
   "poster": "https://m.media-amazon.com/images/M/MV5BNmYxOTAzZWYtOGI3Yi00ODc3LTk5ZjYtZTY0MzVkZTg3YmRiXkEyXkFqcGc@._V1_.jpg",
   "title": "The Nightmare Before Christmas",
@@ -6025,6 +6067,13 @@
   "title": "Peppa Pig: Festival of Fun",
   "year": 2019
  },
+ "peppa s cinema party|2024|banks,fine,ridings,tran": {
+  "checked": "2026-12-15T09:03:15",
+  "imdb": "tt30469484",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOWU1MWNhYjctNTM0NC00ZTg2LTkyYzMtMWE3ZWJkZTk5ZDlkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Peppa's Cinema Party",
+  "year": 2024
+ },
  "persona|2026|andersson,bergman,krook,ullmann": {
   "checked": "2026-12-09T09:01:39",
   "imdb": "tt0060827",
@@ -6415,6 +6464,13 @@
   "title": "Radiohead X Nosferatu: A Symphony of Horror",
   "year": 2024
  },
+ "rafadan tayfa gordion|2025|cosar,fidan,kol,sergen": {
+  "checked": "2026-12-15T09:03:16",
+  "imdb": "tt39150157",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzQ1MWVmYmMtYTk5OC00YjVmLWE1MDctZDhiNzFlZDRmNjkxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Rafadan Tayfa: Gordion",
+  "year": 2026
+ },
  "rafadan tayfa gordion|2026|cosar,fidan,ismer,sergen": {
   "checked": "2026-12-13T11:50:21",
   "imdb": "tt39150157",
@@ -6777,7 +6833,7 @@
   "year": 2026
  },
  "santa contest|2026|bardon,han,sun,yantzi": {
-  "checked": "2026-12-07T09:01:29"
+  "checked": "2026-12-15T09:03:07"
  },
  "santiago the camino therapy|2026|berre,doutey,lamy,samuell": {
   "checked": "2026-12-05T10:57:06",
@@ -7301,7 +7357,7 @@
   "checked": "2026-12-05T16:17:33"
  },
  "spider man brand new brand new day|2026|cretton,holland,sink,zendaya": {
-  "checked": "2026-12-08T09:01:43"
+  "checked": "2026-12-15T09:03:15"
  },
  "spider man brand new brand new day||": {
   "checked": "2026-12-07T20:42:15"
@@ -7580,6 +7636,13 @@
   "imdb": "tt41356909",
   "poster": "https://m.media-amazon.com/images/M/MV5BM2E1YjdiZTEtZDVmMC00NTg0LTk4OGItZjQzNDlkYjYxODU5XkEyXkFqcGc@._V1_.jpg",
   "title": "Thaapi",
+  "year": 2026
+ },
+ "thagappan|2026|jiiva,ramakrishnan,venkat,vijayan": {
+  "checked": "2026-12-15T09:03:10",
+  "imdb": "tt43534206",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYmU3OTE3NmMtOTg5Ny00NjhjLTkxNGMtYzBiNjcxMjNjMmM3XkEyXkFqcGc@._V1_.jpg",
+  "title": "Thagappan",
   "year": 2026
  },
  "they live||": {
@@ -10287,6 +10350,10 @@
   "genres": [],
   "released": null
  },
+ "wd|tt30469484": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt30768979": {
   "genres": [],
   "released": null
@@ -11072,6 +11139,10 @@
   ],
   "released": "2026-10-08"
  },
+ "wd|tt37539458": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt37539573": {
   "genres": [],
   "released": null
@@ -11543,6 +11614,10 @@
   "genres": [],
   "released": null
  },
+ "wd|tt42480032": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt42643242": {
   "genres": [],
   "released": null
@@ -11576,6 +11651,10 @@
   "released": null
  },
  "wd|tt43520896": {
+  "genres": [],
+  "released": null
+ },
+ "wd|tt43534206": {
   "genres": [],
   "released": null
  },
