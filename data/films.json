@@ -331,6 +331,13 @@
   "title": "The Angry Birds Movie 3",
   "year": 2026
  },
+ "angry birds movie 3||": {
+  "checked": "2026-12-15T03:28:18",
+  "imdb": "tt32557122",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjk4N2IwMzUtZDI2Ny00NTE2LTk4ZTMtODVhYjU2YjUwZDM5XkEyXkFqcGc@._V1_.jpg",
+  "title": "The Angry Birds Movie 3",
+  "year": 2026
+ },
  "animal farm|2026|close,harrelson,rogen,serkis": {
   "checked": "2026-11-26T09:02:05",
   "imdb": "tt2467700",
@@ -424,8 +431,22 @@
   "title": "Arthur Christmas",
   "year": 2011
  },
+ "arthur christmas||": {
+  "checked": "2026-12-15T03:28:17",
+  "imdb": "tt1430607",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTczMjMwMTE2OV5BMl5BanBnXkFtZTcwNDU0NTAwNw@@._V1_.jpg",
+  "title": "Arthur Christmas",
+  "year": 2011
+ },
  "artificial unlimited screening||": {
   "checked": "2026-12-05T10:57:09"
+ },
+ "artificial||": {
+  "checked": "2026-12-15T03:28:20",
+  "imdb": "tt37171180",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGQ5ZWY2NTctNzc4ZS00NjEwLTg3ODQtNzRmOGI4MjA5MWVkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Artificial",
+  "year": 2026
  },
  "ash and crayons||": {
   "checked": "2026-11-10T09:02:33",
@@ -1878,7 +1899,7 @@
   "checked": "2026-11-15T10:47:35"
  },
  "de gaulle part 2 liberte|2026|abkarian,baudry,schneider,vartolomei": {
-  "checked": "2026-12-07T20:42:10"
+  "checked": "2026-12-15T03:28:16"
  },
  "de gaulle resistance|2026|abkarian,baudry,beale,lesieur": {
   "checked": "2026-10-22T22:26:27",
@@ -2287,7 +2308,7 @@
   "checked": "2026-12-07T09:01:34"
  },
  "dune part one||": {
-  "checked": "2026-12-07T20:42:12"
+  "checked": "2026-12-15T03:28:19"
  },
  "dune part three|2026|bankole,bardem,pattinson,villeneuve": {
   "checked": "2026-12-02T09:02:36",
@@ -2356,7 +2377,7 @@
   "year": 2024
  },
  "dune parts one and two double bill|2026|": {
-  "checked": "2026-12-06T16:18:20"
+  "checked": "2026-12-15T03:28:12"
  },
  "dune|2026|bardem,bautista,isaac,villeneuve": {
   "checked": "2026-11-21T09:42:14",
@@ -2881,7 +2902,7 @@
   "year": 1993
  },
  "funky stuff||": {
-  "checked": "2026-12-07T09:01:37"
+  "checked": "2026-12-15T03:28:21"
  },
  "further mis adventures of cliff booth|2026|caan,debicki,fincher,pitt": {
   "checked": "2026-12-04T15:49:47",
@@ -3168,6 +3189,20 @@
   "title": "The Grinch",
   "year": 2018
  },
+ "gruffalo s child||": {
+  "checked": "2026-12-15T03:28:20",
+  "imdb": "tt36823912",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmM0NmY5NjItYWZkNC00MTZmLWFmNjMtMGM0YTJmNWE1ODAyXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Child",
+  "year": 2026
+ },
+ "gruffalo the gruffalo s child double bill||": {
+  "checked": "2026-12-15T03:28:22",
+  "imdb": "tt1461418",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZGRjYmRmYTktZjhkNS00ZmQzLWE2MzQtYmNjODVjMDc5MzEwXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Gruffalo",
+  "year": 2009
+ },
  "gruffalo the gruffalo s child|2026|brydon,coltrane,henderson,schuh": {
   "checked": "2026-10-22T22:26:26",
   "imdb": "tt1461418",
@@ -3365,7 +3400,7 @@
   "year": 1996
  },
  "harlan county usa|2026|kopple": {
-  "checked": "2026-12-06T16:18:21"
+  "checked": "2026-12-15T03:28:12"
  },
  "heart of the beast|2026|ayer,lambe,pitt,simmons": {
   "checked": "2026-10-22T22:26:26",
@@ -3679,6 +3714,13 @@
  },
  "how the grinch stole christmas|2001|carrey,howard,momsen,tambor": {
   "checked": "2026-11-22T10:17:54",
+  "imdb": "tt0170016",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZDFhMjEwOWItYmYxNy00NjIxLWFiMmUtNjU5ZDFjNzYwY2I2XkEyXkFqcGc@._V1_.jpg",
+  "title": "How the Grinch Stole Christmas",
+  "year": 2000
+ },
+ "how the grinch stole christmas|2026|baranski,carrey,howard,shannon": {
+  "checked": "2026-12-15T03:28:14",
   "imdb": "tt0170016",
   "poster": "https://m.media-amazon.com/images/M/MV5BZDFhMjEwOWItYmYxNy00NjIxLWFiMmUtNjU5ZDFjNzYwY2I2XkEyXkFqcGc@._V1_.jpg",
   "title": "How the Grinch Stole Christmas",
@@ -4251,6 +4293,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
   "title": "Jumanji: Open World",
   "year": 2026
+ },
+ "kabhi khushi kabhie gham|2001|bachchan,devgn,johar,khan": {
+  "checked": "2026-12-15T03:28:15",
+  "imdb": "tt0248126",
+  "poster": "https://m.media-amazon.com/images/M/MV5BN2MyZGVhNmMtY2JkNy00ZmIzLTkwOGItY2NiM2MyOGMxODkzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Kabhi Khushi Kabhie Gham...",
+  "year": 2001
  },
  "kabhi khushi kabhie gham|2026|bachchan,devgn,johar,khan": {
   "checked": "2026-12-08T09:01:46",
@@ -6296,7 +6345,7 @@
   "year": 2013
  },
  "private hire 1 hour||": {
-  "checked": "2026-12-07T20:42:14"
+  "checked": "2026-12-15T03:28:20"
  },
  "project hail mary|2026|boyce,gosling,huller,lord": {
   "checked": "2026-12-02T09:02:37",
@@ -6926,6 +6975,13 @@
   "title": "Seventeen World Tour (New_)",
   "year": 2026
  },
+ "seventh seal||": {
+  "checked": "2026-12-15T03:28:18",
+  "imdb": "tt0050976",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZDlmYTkzOWUtODQ0MS00MmM4LWE3ZjMtYTEwNGUwMmJkYzIxXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Seventh Seal",
+  "year": 1957
+ },
  "shape of water||": {
   "checked": "2026-11-07T13:53:32",
   "imdb": "tt5580390",
@@ -6995,6 +7051,9 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_.jpg",
   "title": "The Shining",
   "year": 1980
+ },
+ "shorts maybe tomorrow allies in exile|2026|": {
+  "checked": "2026-12-15T03:28:14"
  },
  "sicario|2015|blunt,brolin,toro,villeneuve": {
   "checked": "2026-11-09T09:02:03",
@@ -7643,6 +7702,9 @@
   "title": "Traces of Justice",
   "year": 2026
  },
+ "trains|2026|drygas": {
+  "checked": "2026-12-15T03:28:14"
+ },
  "train|2026|haasan,jayaram,mysskin,nassar": {
   "checked": "2026-12-01T09:01:49",
   "imdb": "tt27192640",
@@ -8025,6 +8087,14 @@
    "flashback film"
   ],
   "released": "1950-01-01"
+ },
+ "wd|tt0050976": {
+  "genres": [
+   "drama film",
+   "fantasy film",
+   "historical film"
+  ],
+  "released": "1957-02-16"
  },
  "wd|tt0051201": {
   "genres": [
@@ -10863,6 +10933,10 @@
   ],
   "released": "2026-05-10"
  },
+ "wd|tt36823912": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt3682448": {
   "genres": [
    "war film",
@@ -10929,6 +11003,14 @@
    "political thriller film"
   ],
   "released": "2026-05-19"
+ },
+ "wd|tt37171180": {
+  "genres": [
+   "drama film",
+   "comedy film",
+   "biographical film"
+  ],
+  "released": "2026-10-05"
  },
  "wd|tt37185884": {
   "genres": [
