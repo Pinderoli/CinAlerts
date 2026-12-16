@@ -5575,6 +5575,13 @@
  "nmixx 1st world tour ep 1 zero frontier live|2026|bae,oh": {
   "checked": "2026-11-24T09:02:08"
  },
+ "no surrender||": {
+  "checked": "2026-12-16T02:53:57",
+  "imdb": "tt8351882",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODcxOWJiOWMtNTAxMy00YTYwLWJmNDctZDZjYzk0MjUzOWQxXkEyXkFqcGc@._V1_.jpg",
+  "title": "No Surrender",
+  "year": 2018
+ },
  "nofx 40 years of fuckin up||": {
   "checked": "2026-10-22T22:26:33",
   "imdb": "tt40644918",
@@ -5591,6 +5598,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BY2FhZGE3NmEtNWJjOC00NDI1LWFhMTQtMjcxNmQzZmEwNGIzXkEyXkFqcGc@._V1_.jpg",
   "title": "Nosferatu",
   "year": 2024
+ },
+ "nostalghia|2026|giordano,josephson,tarkovsky,yankovskiy": {
+  "checked": "2026-12-16T02:53:56",
+  "imdb": "tt10189572",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTM5NWM5MDEtZjVlMS00ZGFlLWE2MTgtZThiZjQ2MjdmMDcwXkEyXkFqcGc@._V1_.jpg",
+  "title": "Nostalghia",
+  "year": 1997
  },
  "not another film quiz||": {
   "checked": "2026-11-26T17:40:27"
@@ -9402,6 +9416,10 @@
   ],
   "released": "2019-04-05"
  },
+ "wd|tt10189572": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt10370710": {
   "genres": [
    "drama film",
@@ -12101,6 +12119,12 @@
  "wd|tt8207132": {
   "genres": [],
   "released": null
+ },
+ "wd|tt8351882": {
+  "genres": [
+   "action film"
+  ],
+  "released": "2018-01-01"
  },
  "wd|tt8613070": {
   "genres": [
