@@ -929,6 +929,16 @@
   "title": "BTS World Tour 'Arirang' in Buenos Aires: Live Viewing",
   "year": 2026
  },
+ "bts world tour arirang in jakarta live viewing|2026|bts,ha": {
+  "checked": "2026-12-16T09:02:16",
+  "imdb": "tt50488328",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMWNiNWQwNTQtN2JjYi00NmE2LWIxZWQtNDM0ZTM1MWM5NTFiXkEyXkFqcGc@._V1_.jpg",
+  "title": "BTS World Tour 'Arirang' in Jakarta: Live Viewing",
+  "year": 2026
+ },
+ "bts world tour arirang in jakarta live|2026|bts,ha": {
+  "checked": "2026-12-16T09:02:16"
+ },
  "bts world tour arirang in kaohsiung live viewing|2026|bts,ha": {
   "checked": "2026-11-09T09:02:11",
   "imdb": "tt50486016",
@@ -10754,6 +10764,14 @@
   ],
   "released": "2026-05-16"
  },
+ "wd|tt34491649": {
+  "genres": [
+   "epic film",
+   "Bible film",
+   "drama film"
+  ],
+  "released": "2026-12-01"
+ },
  "wd|tt34515768": {
   "genres": [],
   "released": null
@@ -11921,6 +11939,10 @@
   "genres": [],
   "released": null
  },
+ "wd|tt50488328": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt50521369": {
   "genres": [],
   "released": null
@@ -12573,6 +12595,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BNGRmYzRkMmQtZmFlMC00YmZjLWI5NDktNGM4ZmI4YzNkNTcwXkEyXkFqcGc@._V1_.jpg",
   "title": "Zardoz",
   "year": 1974
+ },
+ "zero a d the birth of christ|2027|cassel,mendelsohn,monteverde,worthington": {
+  "checked": "2026-12-16T09:02:16",
+  "imdb": "tt34491649",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTgzOGI2MjgtZDg3NC00NDI4LWIwYTAtZjc1OTNhZjk0Y2Y2XkEyXkFqcGc@._V1_.jpg",
+  "title": "Zero A.D.: The Birth of Christ",
+  "year": 2026
  },
  "zindagi na milegi dobara|2026|akhtar,kaif,roshan": {
   "checked": "2026-10-24T09:28:29"
