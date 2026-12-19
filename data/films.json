@@ -23,6 +23,13 @@
   "title": "2001: A Space Odyssey",
   "year": 1968
  },
+ "2001 a space odyssey||": {
+  "checked": "2026-12-19T13:04:55",
+  "imdb": "tt0062622",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_.jpg",
+  "title": "2001: A Space Odyssey",
+  "year": 1968
+ },
  "2026 2027 and team concert tour mark on you|2026|ej,fuma,k": {
   "checked": "2026-12-13T11:50:24"
  },
@@ -131,6 +138,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BYzQyYjZmMjctMzIyZi00MDI0LWJhNGQtMzQ3MTFlNDgwNGM5XkEyXkFqcGc@._V1_.jpg",
   "title": "Backrooms",
   "year": 2026
+ },
+ "after dark fargo|2027|buscemi,coen,macy,mcdormand": {
+  "checked": "2026-12-19T13:04:55",
+  "imdb": "tt0116282",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNjg4MWE0MjEtODFhNy00MjA5LTg5ODktMzgwNWFmZTAwNjBlXkEyXkFqcGc@._V1_.jpg",
+  "title": "Fargo",
+  "year": 1996
  },
  "after dark in bruges|2026|farrell,fiennes,gleeson,mcdonagh": {
   "checked": "2026-12-05T10:57:09",
@@ -2938,6 +2952,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BZGNjMWMwNWEtYTQ2YS00N2E5LTg5ZWYtMDgzM2UxMTE1ZTE4XkEyXkFqcGc@._V1_.jpg",
   "title": "From Dusk Till Dawn",
   "year": 1996
+ },
+ "frozen|2025|bell,buck,ii,menzel": {
+  "checked": "2026-12-19T13:04:54",
+  "imdb": "tt2294629",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTQ1MjQwMTE5OF5BMl5BanBnXkFtZTgwNjk3MTcyMDE@._V1_.jpg",
+  "title": "Frozen",
+  "year": 2013
  },
  "fugitive|1993|davis,ford,jones,ward": {
   "checked": "2026-11-02T09:01:16",
@@ -8886,6 +8907,25 @@
   ],
   "released": "1995-01-01"
  },
+ "wd|tt0116282": {
+  "genres": [
+   "comedy film",
+   "drama film",
+   "film noir",
+   "comedy drama",
+   "action film",
+   "crime film",
+   "mystery film",
+   "neo-noir",
+   "thriller film",
+   "police procedural film",
+   "crime drama film",
+   "black comedy film",
+   "suspense film",
+   "crime thriller film"
+  ],
+  "released": "1996-03-08"
+ },
  "wd|tt0116367": {
   "genres": [
    "comedy film",
@@ -9947,6 +9987,18 @@
   ],
   "released": "2025-12-17"
  },
+ "wd|tt2294629": {
+  "genres": [
+   "comedy film",
+   "fantasy film",
+   "comedy drama",
+   "musical film",
+   "family film",
+   "cinematic fairy tale",
+   "coming-of-age film"
+  ],
+  "released": "2013-11-10"
+ },
  "wd|tt2304426": {
   "genres": [
    "drama film"
@@ -10896,6 +10948,12 @@
    "LGBTQ-related film"
   ],
   "released": "2026-05-21"
+ },
+ "wd|tt35514120": {
+  "genres": [
+   "werewolf film"
+  ],
+  "released": "2026-12-25"
  },
  "wd|tt35538033": {
   "genres": [
@@ -12270,6 +12328,20 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BYjgzODFlMTgtNDhiMS00ZGZmLTliOTUtMjU5NjBkYmU4NGNkXkEyXkFqcGc@._V1_.jpg",
   "title": "Nosferatu the Vampyre",
   "year": 1979
+ },
+ "werwulf|2027|dafoe,depp,eggers,johnson": {
+  "checked": "2026-12-19T13:04:54",
+  "imdb": "tt35514120",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDVhOGE4MzItMmEyYi00ZWNiLTk0YTUtODM1YWIwNmVmMWIyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Werwulf",
+  "year": 2026
+ },
+ "werwulf||": {
+  "checked": "2026-12-19T13:04:55",
+  "imdb": "tt35514120",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDVhOGE4MzItMmEyYi00ZWNiLTk0YTUtODM1YWIwNmVmMWIyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Werwulf",
+  "year": 2026
  },
  "whalefall|2026|abrams,brolin,duffield,shue": {
   "checked": "2026-10-22T22:26:27",
