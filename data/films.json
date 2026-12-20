@@ -1875,6 +1875,13 @@
   "title": "Cosmic Samson",
   "year": 2026
  },
+ "coward|2026|campagne,dhont,macchia,wertz": {
+  "checked": "2026-12-20T13:10:13",
+  "imdb": "tt39328391",
+  "poster": "https://m.media-amazon.com/images/M/MV5BODZiNjNmNWMtNTIxNy00OTcwLThjYjQtMTQ1ZmVmZTgyODU5XkEyXkFqcGc@._V1_.jpg",
+  "title": "Coward",
+  "year": 2026
+ },
  "coward|2027|campagne,dhont,macchia": {
   "checked": "2026-11-25T09:00:54",
   "imdb": "tt39328391",
@@ -2168,7 +2175,7 @@
   "checked": "2026-12-04T09:14:24"
  },
  "disney s hexed||": {
-  "checked": "2026-12-12T23:00:44"
+  "checked": "2026-12-20T13:10:13"
  },
  "disney s hexed||jones,steinfeld,ullman,veerasunthorn": {
   "checked": "2026-11-23T19:11:20"
@@ -4806,6 +4813,12 @@
   "title": "A Long Winter",
   "year": 2026
  },
+ "lord of the rings the fellowship of the ring x||": {
+  "checked": "2026-12-20T13:10:16"
+ },
+ "lord of the rings the return of the king ee||": {
+  "checked": "2026-12-20T13:10:15"
+ },
  "lord of the rings the rings of power ep 7|2026|": {
   "checked": "2026-11-16T09:01:09"
  },
@@ -4814,6 +4827,9 @@
  },
  "lord of the rings the rings of power series 3 episode 7|2026|": {
   "checked": "2026-11-16T09:01:12"
+ },
+ "lord of the rings the two towers ee||": {
+  "checked": "2026-12-20T13:10:15"
  },
  "lord of the rings trilogy extended editions||": {
   "checked": "2026-12-06T16:18:22"
@@ -12707,5 +12723,8 @@
  },
  "zog snail and the whale|2024|brydon,hawkins,lang,rigg": {
   "checked": "2026-11-07T13:53:24"
+ },
+ "zootropolis||": {
+  "checked": "2026-12-20T13:10:13"
  }
 }
