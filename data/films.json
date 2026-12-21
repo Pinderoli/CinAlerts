@@ -490,7 +490,7 @@
   "checked": "2026-12-11T12:36:54"
  },
  "athimanoharam malayalam|2026|jagadish,jasmine,mohanlal,moorthy": {
-  "checked": "2026-12-11T12:36:57"
+  "checked": "2026-12-21T16:47:43"
  },
  "athimanoharam|2026|jasmine,jayan,moorthy,siddique": {
   "checked": "2026-12-15T09:03:09",
@@ -3589,6 +3589,13 @@
   "title": "Heysel 85",
   "year": 2026
  },
+ "high and low||": {
+  "checked": "2026-12-21T16:47:44",
+  "imdb": "tt0057565",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMGJiNzllYjktODAzNS00OGUzLTlmY2MtMjA2ZTZhYTY1OTc4XkEyXkFqcGc@._V1_.jpg",
+  "title": "High and Low",
+  "year": 1963
+ },
  "hocus pocus|2020|midler,najimy,ortega,parker": {
   "checked": "2026-10-22T22:26:28",
   "imdb": "tt0107120",
@@ -4459,7 +4466,7 @@
   "year": 1949
  },
  "king hindi|2026|anand,bachchan,khan": {
-  "checked": "2026-12-11T12:36:56"
+  "checked": "2026-12-21T16:47:43"
  },
  "king of salangpur gujarati|2026|deshaval,pandya,saloni": {
   "checked": "2026-12-02T09:02:39"
@@ -4600,6 +4607,13 @@
  },
  "la gradiva|2027|atlan,buresi,henry,quignard": {
   "checked": "2026-12-13T11:50:23",
+  "imdb": "tt36107185",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTRlMjQ0YzAtMTY3MC00YzgzLTlmNGQtYzNkYzhhMDA5NmQ3XkEyXkFqcGc@._V1_.jpg",
+  "title": "La Gradiva",
+  "year": 2026
+ },
+ "la gradiva||": {
+  "checked": "2026-12-21T16:47:44",
   "imdb": "tt36107185",
   "poster": "https://m.media-amazon.com/images/M/MV5BZTRlMjQ0YzAtMTY3MC00YzgzLTlmNGQtYzNkYzhhMDA5NmQ3XkEyXkFqcGc@._V1_.jpg",
   "title": "La Gradiva",
@@ -6940,6 +6954,9 @@
   "title": "Santosh",
   "year": 2024
  },
+ "sarah and duck creative collaborations||": {
+  "checked": "2026-12-21T16:47:45"
+ },
  "sathyavin savithri|2026|manjunath,mysskin,parvathi,vijaay": {
   "checked": "2026-11-26T09:02:00"
  },
@@ -7363,6 +7380,9 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BYTJiOGU5YjMtN2QxOC00ZTM2LTgwNjktMmJjYTYxNjQyZWIxXkEyXkFqcGc@._V1_.jpg",
   "title": "Smurfs",
   "year": 2025
+ },
+ "snail and the whale||": {
+  "checked": "2026-12-21T16:47:45"
  },
  "snowmantm and the snowmantm and the snowdog|2026|": {
   "checked": "2026-12-13T11:50:20"
@@ -7872,6 +7892,13 @@
  "trip to the northern lights special preview||": {
   "checked": "2026-11-24T18:49:13"
  },
+ "troy||": {
+  "checked": "2026-12-21T16:47:45",
+  "imdb": "tt0332452",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTk5MzU1MDMwMF5BMl5BanBnXkFtZTcwNjczODMzMw@@._V1_.jpg",
+  "title": "Troy",
+  "year": 2004
+ },
  "tu hai meri kiran|2026|iqbal,rawal,sinha": {
   "checked": "2026-10-27T09:11:16",
   "imdb": "tt33321821",
@@ -8274,6 +8301,16 @@
    "disaster film"
   ],
   "released": "1961-01-01"
+ },
+ "wd|tt0057565": {
+  "genres": [
+   "drama film",
+   "film noir",
+   "film based on a novel",
+   "police procedural",
+   "neo-noir"
+  ],
+  "released": "1963-01-01"
  },
  "wd|tt0058946": {
   "genres": [
@@ -9294,6 +9331,15 @@
    "Christmas film"
   ],
   "released": "2003-01-01"
+ },
+ "wd|tt0332452": {
+  "genres": [
+   "drama film",
+   "action film",
+   "war film",
+   "sword-and-sandal film"
+  ],
+  "released": "2004-01-01"
  },
  "wd|tt0338348": {
   "genres": [
@@ -12711,6 +12757,9 @@
   "title": "Zero A.D.: The Birth of Christ",
   "year": 2026
  },
+ "zero a d|2027|cassel,mendelsohn,monteverde,worthington": {
+  "checked": "2026-12-21T16:47:43"
+ },
  "zindagi na milegi dobara|2026|akhtar,kaif,roshan": {
   "checked": "2026-10-24T09:28:29"
  },
@@ -12723,6 +12772,9 @@
  },
  "zog snail and the whale|2024|brydon,hawkins,lang,rigg": {
   "checked": "2026-11-07T13:53:24"
+ },
+ "zog||": {
+  "checked": "2026-12-21T16:47:46"
  },
  "zootropolis||": {
   "checked": "2026-12-20T13:10:13"
