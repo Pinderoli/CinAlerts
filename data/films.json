@@ -4131,6 +4131,13 @@
   "title": "The Influencer Project",
   "year": 2026
  },
+ "ink|2027|boyle,connell,foy,pearce": {
+  "checked": "2026-12-24T14:46:33",
+  "imdb": "tt37967547",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTJlMDkxODMtODE4MC00YjQ2LTlhZGItOTJiYzcwYTc3NDAzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Ink",
+  "year": 2026
+ },
  "ink||": {
   "checked": "2026-12-22T14:54:49",
   "imdb": "tt37967547",
@@ -5560,6 +5567,9 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BYzE0Y2E0NGYtYzRmMy00ZDRjLTk1NDItNjZjYTMyMmJjMGYxXkEyXkFqcGc@._V1_.jpg",
   "title": "The NeverEnding Story",
   "year": 1984
+ },
+ "new year s eve concert with berliner philharmoniker||": {
+  "checked": "2026-12-24T14:46:34"
  },
  "new year s eve concert with berlinerphilharmoniker||": {
   "checked": "2026-12-18T12:06:35"
@@ -7414,6 +7424,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BYjA1MzdlMmUtN2VmNS00MTY5LTkxMWYtZTM5NzBkMzQ5OGRjXkEyXkFqcGc@._V1_.jpg",
   "title": "Snuff Bottle Connection",
   "year": 1977
+ },
+ "social network||": {
+  "checked": "2026-12-24T14:46:34",
+  "imdb": "tt1285016",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMjlkNTE5ZTUtNGEwNy00MGVhLThmZjMtZjU1NDE5Zjk1NDZkXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Social Network",
+  "year": 2010
  },
  "social reckoning|2026|madison,magnussen,mosaku,sorkin": {
   "checked": "2026-10-22T22:26:26",
@@ -9739,6 +9756,14 @@
    "adventure film"
   ],
   "released": "2026-01-01"
+ },
+ "wd|tt1285016": {
+  "genres": [
+   "trial film",
+   "drama film",
+   "biographical film"
+  ],
+  "released": "2010-09-24"
  },
  "wd|tt13276012": {
   "genres": [
