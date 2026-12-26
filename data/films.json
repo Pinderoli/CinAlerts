@@ -195,6 +195,13 @@
   "title": "The Piano Teacher",
   "year": 2001
  },
+ "after dark the shining|2027|duvall,kubrick,lloyd,nicholson": {
+  "checked": "2026-12-26T14:05:07",
+  "imdb": "tt0081505",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_.jpg",
+  "title": "The Shining",
+  "year": 1980
+ },
  "after hours with goldies||": {
   "checked": "2026-10-22T22:26:33"
  },
@@ -1808,6 +1815,20 @@
   "title": "Club Kid",
   "year": 2026
  },
+ "club kid|2027|absolom,calva,firstman": {
+  "checked": "2026-12-26T14:05:07",
+  "imdb": "tt38058097",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTNlYTY0NDgtYjc2Ny00YjU2LWFkYTEtMThlODc5MDFjNDBkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Club Kid",
+  "year": 2026
+ },
+ "club kid|2027|baptiste,calva,delevingne,firstman": {
+  "checked": "2026-12-26T14:05:06",
+  "imdb": "tt38058097",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTNlYTY0NDgtYjc2Ny00YjU2LWFkYTEtMThlODc5MDFjNDBkXkEyXkFqcGc@._V1_.jpg",
+  "title": "Club Kid",
+  "year": 2026
+ },
  "club kid||": {
   "checked": "2026-12-18T12:06:35",
   "imdb": "tt38058097",
@@ -2687,7 +2708,7 @@
   "year": 2026
  },
  "everybody to kenmure st|2026|sierra": {
-  "checked": "2026-12-13T11:50:22"
+  "checked": "2026-12-26T14:05:00"
  },
  "exorcist||": {
   "checked": "2026-10-24T12:57:01",
@@ -3603,6 +3624,20 @@
   "title": "High and Low",
   "year": 1963
  },
+ "history of concrete|2027|macco,wilson": {
+  "checked": "2026-12-26T14:05:05",
+  "imdb": "tt39150234",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzRhOTZhNGMtNDM2ZS00YTA1LTg1ZGItZDEyNTI1NTdlOTgzXkEyXkFqcGc@._V1_.jpg",
+  "title": "The History of Concrete",
+  "year": 2026
+ },
+ "history of concrete|2027|wilson": {
+  "checked": "2026-12-26T14:05:05",
+  "imdb": "tt39150234",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMzRhOTZhNGMtNDM2ZS00YTA1LTg1ZGItZDEyNTI1NTdlOTgzXkEyXkFqcGc@._V1_.jpg",
+  "title": "The History of Concrete",
+  "year": 2026
+ },
  "history of concrete||": {
   "checked": "2026-12-23T14:46:24",
   "imdb": "tt39150234",
@@ -4133,6 +4168,13 @@
  },
  "ink|2027|boyle,connell,foy,pearce": {
   "checked": "2026-12-24T14:46:33",
+  "imdb": "tt37967547",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZTJlMDkxODMtODE4MC00YjQ2LTlhZGItOTJiYzcwYTc3NDAzXkEyXkFqcGc@._V1_.jpg",
+  "title": "Ink",
+  "year": 2026
+ },
+ "ink|2027|boyle,foy,kennedy,oconnell": {
+  "checked": "2026-12-26T14:05:05",
   "imdb": "tt37967547",
   "poster": "https://m.media-amazon.com/images/M/MV5BZTJlMDkxODMtODE4MC00YjQ2LTlhZGItOTJiYzcwYTc3NDAzXkEyXkFqcGc@._V1_.jpg",
   "title": "Ink",
@@ -6103,6 +6145,13 @@
   "title": "Paper Tiger",
   "year": 2026
  },
+ "paper tiger|2027|driver,gray,johansson,teller": {
+  "checked": "2026-12-26T14:05:00",
+  "imdb": "tt34385689",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMWRlNDNmNGQtY2ExMy00OWI4LTllNWQtZjA5YWQzZmNlYmI4XkEyXkFqcGc@._V1_.jpg",
+  "title": "Paper Tiger",
+  "year": 2026
+ },
  "paper tiger||": {
   "checked": "2026-11-23T19:11:23",
   "imdb": "tt34385689",
@@ -6275,6 +6324,13 @@
  },
  "polar express|2026|deezen,gaye,hanks,zemeckis": {
   "checked": "2026-11-24T09:02:03",
+  "imdb": "tt0338348",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMTM1NTU0NTE4MV5BMl5BanBnXkFtZTcwMTQ0MjEzMw@@._V1_.jpg",
+  "title": "The Polar Express",
+  "year": 2004
+ },
+ "polar express|2027|deezen,gaye,hanks,zemeckis": {
+  "checked": "2026-12-26T14:05:04",
   "imdb": "tt0338348",
   "poster": "https://m.media-amazon.com/images/M/MV5BMTM1NTU0NTE4MV5BMl5BanBnXkFtZTcwMTQ0MjEzMw@@._V1_.jpg",
   "title": "The Polar Express",
@@ -6768,6 +6824,13 @@
   "title": "Red Rooms",
   "year": 2023
  },
+ "rehearsals for a revolution|2027|ahangarani": {
+  "checked": "2026-12-26T14:05:03",
+  "imdb": "tt41593500",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTMzYTY4MjgtNDlhYy00MzliLWE1ZTgtMmFmYTFlMGFmYzI5XkEyXkFqcGc@._V1_.jpg",
+  "title": "Rehearsals for a Revolution",
+  "year": 2026
+ },
  "relaxed shaun the sheep the beast of mossy bottom||": {
   "checked": "2026-11-09T09:02:13"
  },
@@ -6906,6 +6969,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BZDEyY2M2MGMtYjg5OC00ZWFjLWFkZDQtNmQzZTdiYmYzZTBkXkEyXkFqcGc@._V1_.jpg",
   "title": "Rocky",
   "year": 1976
+ },
+ "roman holiday|2027|albert,hepburn,peck,wyler": {
+  "checked": "2026-12-26T14:05:06",
+  "imdb": "tt0046250",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMGE5MTA2NDUtYTQ3Yi00YzM4LWJlODItNDE1ZTRjYjY0M2E5XkEyXkFqcGc@._V1_.jpg",
+  "title": "Roman Holiday",
+  "year": 1953
  },
  "room on the broom||": {
   "checked": "2026-10-22T22:26:33",
@@ -7095,6 +7165,13 @@
  "screenwriting salon||": {
   "checked": "2026-11-29T11:08:56"
  },
+ "se7en||": {
+  "checked": "2026-12-26T14:05:07",
+  "imdb": "tt20190076",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMmQ1YWFlYWEtOWNkZS00ODM2LWFlZTAtMmIyZDZkMTZmZjhiXkEyXkFqcGc@._V1_.jpg",
+  "title": "Se7en",
+  "year": 2022
+ },
  "secret lives of baba segi s wives|2026|adekola,ademoye,aigbe,oriahi": {
   "checked": "2026-11-26T09:02:04",
   "imdb": "tt43743835",
@@ -7238,7 +7315,7 @@
   "year": 1980
  },
  "shorts maybe tomorrow allies in exile|2026|": {
-  "checked": "2026-12-15T03:28:14"
+  "checked": "2026-12-26T14:05:02"
  },
  "sicario|2015|blunt,brolin,toro,villeneuve": {
   "checked": "2026-11-09T09:02:03",
@@ -7267,6 +7344,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BNDdhOGJhYzctYzYwZC00YmI2LWI0MjctYjg4ODdlMDExYjBlXkEyXkFqcGc@._V1_.jpg",
   "title": "The Silence of the Lambs",
   "year": 1991
+ },
+ "silent friend|2027|enyedi,leung,seydoux,wedler": {
+  "checked": "2026-12-26T14:05:06",
+  "imdb": "tt27811632",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZDFmM2I1NWItYzdlNi00NTk0LWExNGMtMWMxZGEyN2E1NTUyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Silent Friend",
+  "year": 2025
  },
  "sindure jatra nepali|2026|": {
   "checked": "2026-12-08T09:01:49"
@@ -7661,7 +7745,7 @@
   "year": 2021
  },
  "surprise preview|2026|": {
-  "checked": "2026-12-18T12:06:34"
+  "checked": "2026-12-26T14:05:03"
  },
  "tabby mctat room on the broom|2025|directors": {
   "checked": "2026-10-30T09:01:51"
@@ -7815,6 +7899,13 @@
  "thunderbirds 4k restoration double bill 2026||": {
   "checked": "2026-11-22T15:12:40"
  },
+ "tiddler smeds and the smoos|2025|": {
+  "checked": "2026-12-26T14:05:07",
+  "imdb": "tt33337952",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzM4Nzc3ZmEtZjExZC00MjExLWJiOGMtNmVmYzg5NzJmNWVhXkEyXkFqcGc@._V1_.jpg",
+  "title": "Tiddler",
+  "year": 2024
+ },
  "tiddler||": {
   "checked": "2026-11-16T09:01:13",
   "imdb": "tt33337952",
@@ -7912,7 +8003,7 @@
   "year": 2026
  },
  "trains|2026|drygas": {
-  "checked": "2026-12-15T03:28:14"
+  "checked": "2026-12-26T14:05:03"
  },
  "train|2026|haasan,jayaram,mysskin,nassar": {
   "checked": "2026-12-01T09:01:49",
@@ -8303,6 +8394,14 @@
    "flashback film"
   ],
   "released": "1950-01-01"
+ },
+ "wd|tt0046250": {
+  "genres": [
+   "drama film",
+   "romantic comedy film",
+   "comedy film"
+  ],
+  "released": "1953-08-27"
  },
  "wd|tt0050976": {
   "genres": [
@@ -10024,6 +10123,10 @@
   ],
   "released": null
  },
+ "wd|tt20190076": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt20204886": {
   "genres": [
    "comedy film",
@@ -10386,6 +10489,12 @@
    "drama film"
   ],
   "released": null
+ },
+ "wd|tt27811632": {
+  "genres": [
+   "drama film"
+  ],
+  "released": "2025-09-05"
  },
  "wd|tt27930066": {
   "genres": [],
