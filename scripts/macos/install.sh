@@ -3,6 +3,9 @@
 #
 #   scripts/macos/install.sh <ntfy-topic> [HH:MM]
 #
+# To upload results to the Cloudflare site as well, set CINALERTS_API_URL and CINALERTS_INGEST_TOKEN
+# when running this.
+#
 # Uses its own clone in ~/.cinalerts, so it never touches your working copy. Runs daily at the
 # given time (default 09:00), or as soon as the Mac wakes if it was asleep then.
 # Remove everything with scripts/macos/uninstall.sh.
@@ -44,6 +47,8 @@ cat > "$HOME_DIR/env" <<EOF
 NTFY_TOPIC=$TOPIC
 PYTHON=$HOME_DIR/venv/bin/python
 CINALERTS_RUNNER=$(hostname -s)
+CINALERTS_API_URL=${CINALERTS_API_URL:-}
+CINALERTS_INGEST_TOKEN=${CINALERTS_INGEST_TOKEN:-}
 EOF
 
 mkdir -p "$(dirname "$PLIST")"

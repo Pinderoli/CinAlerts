@@ -88,22 +88,42 @@ IMDb, Wikidata and ntfy requests never use the proxy.
 You get one alert per film per cinema. If a film stops showing there for 30 days and comes back,
 you get alerted again.
 
-## Towards a public app
+## The Cloudflare site
 
-What already supports public use:
+[`worker/`](worker) is a Cloudflare Worker that serves the same website from `docs/`, plus alerts
+that each visitor sets up for themselves. It fits Cloudflare's free plan at this size.
 
-- The website is static and needs no accounts. Cinema choices are stored in the visitor's browser.
-- Scanning is decoupled from any device: proxy plus Actions, or any cheap always-on box.
-- The data is plain JSON per chain, which an iOS app could read directly.
+| Piece | Job |
+| --- | --- |
+| Worker | Serves the site, and listings at the same `data/chains/<chain>.json` URLs |
+| D1 database | Latest listings, what has been seen where, and alert subscriptions |
+| Scheduled job, every 15 minutes, 08:00 to 21:00 UK time | Groups new re-runs into one notification per person. Warns the owner through ntfy when a chain hasn't updated for 36 hours, and again when it recovers |
+| Queue | Sends the notifications (Web Push), retrying failures |
 
-What's still personal: alerts come from `config.toml`, meaning one set of cinemas sent to one
-ntfy topic. Options for per-user alerts:
+The scan doesn't run on Cloudflare: chains that block data centres would block it there too. Each
+runner uploads what it scanned if `CINALERTS_API_URL` and `CINALERTS_INGEST_TOKEN` are set (as a
+repo variable and a repo secret for GitHub Actions, or in `~/.cinalerts/env` on the Mac). It still
+commits to git as well, so GitHub Pages and the `config.toml` alerts keep working.
 
-1. **Per-cinema ntfy topics.** Publish each cinema's new re-runs to its own topic (e.g.
-   `cinalerts-odeon-153`), and the site's picker shows "subscribe" links. No backend or accounts,
-   but it needs a self-hosted ntfy server, since ntfy.sh limits daily messages.
-2. **A small backend.** Store users' cinemas and genres, and send through Web Push or APNs. This is
-   the route for an App Store app.
+Visitors pick cinemas and press **Get alerts**. There are no accounts; the subscription belongs to
+that browser. On iPhone and iPad, the site has to be added to the Home Screen first.
+
+### Deploying
+
+From `worker/`, after `npm ci` and `npx cf auth login`:
+
+1. Create the database with `npx cf d1 create --name cinalerts`, and put its ID in
+   `cloudflare.config.ts` in place of the placeholder.
+2. Create the queue with `npx cf queues create --queue-name cinalerts-push`.
+3. `npx cf d1 migrations apply <database-id>`
+4. `npm run secrets -- <ntfy topic for scan warnings>`. This writes `.env.production.local`. Keep a
+   copy: replacing `VAPID_JWK` later cancels everyone's alerts.
+5. `npm run deploy -- --secrets-file .env.production.local`
+6. Set the two `CINALERTS_` values on each runner, then run `python -m cinalerts publish` to upload
+   the current listings.
+
+To develop, run `npx cf d1 migrations apply <database-id> --local`, then `npm run dev`. `npm test`
+and `npm run check` cover the Worker.
 
 ## Running locally
 
@@ -125,6 +145,8 @@ cinalerts/
   titles.py     title cleaning and re-run markers
   identify.py   IMDb + Wikidata matching, cached
   run.py        scan → find re-runs → write site data → alert
-docs/           the GitHub Pages site (static HTML/JS reading docs/data/*.json)
+  publish.py    uploads results to the Cloudflare site
+worker/         the Cloudflare site: API, database, scheduled alerts
+docs/           the website, served by GitHub Pages and by the Worker (static HTML/JS reading docs/data/*.json)
 data/           lookup cache and alert history
 ```

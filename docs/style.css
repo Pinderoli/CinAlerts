@@ -176,6 +176,8 @@ input[type=search]:focus, select:focus { outline: 2px solid var(--gold); outline
   cursor: pointer;
 }
 
+[hidden] { display: none !important; }
+
 .empty { grid-column: 1 / -1; padding: 40px 0; color: var(--muted); text-align: center; }
 
 dialog {
@@ -200,6 +202,13 @@ dialog::backdrop { background: rgba(0, 0, 0, .7); }
 .cinema-list label { display: flex; gap: 8px; align-items: center; padding: 5px 2px; font-size: 14px; cursor: pointer; }
 .cinema-list label small { color: var(--muted); }
 .cinema-list input { accent-color: var(--gold); }
+
+#alerts p { margin: 0; color: var(--muted); font-size: 14px; }
+.button:disabled { opacity: .5; cursor: default; }
+.genre-list { margin: 0; padding: 0; border: 0; color: var(--muted); font-size: 14px; overflow-y: auto; }
+.genre-list div { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 4px 10px; margin-top: 6px; }
+.genre-list label { display: flex; gap: 8px; align-items: center; color: var(--text); cursor: pointer; }
+.genre-list input { accent-color: var(--gold); }
 
 #config-out {
   margin: 0;
