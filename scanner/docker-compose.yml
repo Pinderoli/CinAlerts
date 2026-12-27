@@ -1,0 +1,14 @@
+# For a NAS or any other always-on machine with Docker. Put GITHUB_TOKEN=... in a .env file
+# next to this one, then run:  docker compose up -d --build
+services:
+  cinalerts:
+    build: .
+    container_name: cinalerts
+    restart: unless-stopped
+    environment:
+      GITHUB_TOKEN: ${GITHUB_TOKEN:?put GITHUB_TOKEN in .env}
+      SCAN_TIME: ${SCAN_TIME:-09:00}
+    volumes:
+      - data:/data
+volumes:
+  data:

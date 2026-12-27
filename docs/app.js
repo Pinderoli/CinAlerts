@@ -82,7 +82,7 @@ async function load() {
 
   updatePickCount();
   render();
-  if (location.hash) focusFilm(decodeURIComponent(location.hash.slice(1)));
+  if (location.hash) followHash();
 }
 
 function filmMatches(f) {
@@ -175,12 +175,6 @@ function updatePickCount() {
   $("#pick-count").textContent = state.myCinemas.size ? `(${state.myCinemas.size})` : "";
 }
 
-function configSnippet() {
-  const ids = [...state.myCinemas].sort();
-  const lines = ids.map((id) => `  "${id}",  # ${chainName(cinemaById[id]?.chain)} ${cinemaById[id]?.name ?? ""}`);
-  return `cinemas = [\n${lines.join("\n")}\n]`;
-}
-
 $("#search").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); render(); });
 $("#age").addEventListener("change", (e) => { state.age = Number(e.target.value); store.set("age", state.age); render(); });
 $("#mine").addEventListener("change", (e) => { state.mine = e.target.checked; store.set("mine", state.mine); render(); });
@@ -200,12 +194,12 @@ document.addEventListener("click", (e) => {
   }
 });
 
-$("#pick").addEventListener("click", () => {
+function openPicker() {
   $("#cinema-search").value = "";
-  $("#config-out").hidden = true;
   renderCinemaList();
-  $("#picker").showModal();
-});
+  if (!$("#picker").open) $("#picker").showModal();
+}
+$("#pick").addEventListener("click", openPicker);
 $("#cinema-search").addEventListener("input", renderCinemaList);
 $("#cinema-list").addEventListener("change", (e) => {
   const id = e.target.value;
@@ -221,14 +215,62 @@ $("#clear").addEventListener("click", () => {
   renderCinemaList();
   render();
 });
-$("#copy").addEventListener("click", async () => {
-  const text = configSnippet();
-  $("#config-out").textContent = text;
-  $("#config-out").hidden = false;
-  try { await navigator.clipboard.writeText(text); $("#copy").textContent = "Copied"; } catch { $("#copy").textContent = "Copy from below"; }
-  setTimeout(() => ($("#copy").textContent = "Copy for config.toml"), 2000);
+
+// Email alerts. Sign-ups go to a Google Apps Script (email/Code.gs), not to this site.
+const ALERT_MODES = {
+  subscribe: { title: "Email alerts", button: "Sign up", done: "Check your inbox and click the link to confirm. If it isn't there, look in spam." },
+  confirm: { title: "Confirm alerts", text: "Get an email when a re-run is listed at your cinemas.", button: "Confirm", done: "You're signed up. Your first email will list what's on now." },
+  unsubscribe: { title: "Unsubscribe", text: "Stop all CinAlerts emails to you?", button: "Unsubscribe", done: "You're unsubscribed." },
+};
+let alertRequest = {};
+
+function openAlerts(action, token) {
+  if (action === "subscribe" && !state.myCinemas.size) return openPicker();
+  const n = state.myCinemas.size;
+  const mode = ALERT_MODES[action];
+  alertRequest = { action, token };
+  $("#picker").close();
+  $("#alerts-title").textContent = mode.title;
+  $("#alerts-text").textContent = mode.text ?? `Get an email when a re-run is listed at the ${n === 1 ? "cinema" : `${n} cinemas`} you chose.`;
+  $("#email").hidden = $("#email").disabled = action !== "subscribe";
+  $("#alerts-privacy").hidden = action !== "subscribe";
+  $("#alerts-message").textContent = "";
+  $("#alerts-submit").textContent = mode.button;
+  $("#alerts-submit").hidden = $("#alerts-submit").disabled = false;
+  if (!$("#alerts").open) $("#alerts").showModal();
+}
+
+$("#alerts-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const request = { ...alertRequest };
+  if (request.action === "subscribe") Object.assign(request, { email: $("#email").value.trim(), cinemas: [...state.myCinemas] });
+  $("#alerts-submit").disabled = true;
+  $("#alerts-message").textContent = "Sending…";
+  let result;
+  try {
+    // A plain string body keeps this a "simple" request; Apps Script can't answer CORS preflights.
+    result = await (await fetch(ALERTS_API, { method: "POST", body: JSON.stringify(request) })).json();
+  } catch {
+    result = { ok: false, error: "Couldn't reach the sign-up service. Please try again." };
+  }
+  $("#alerts-submit").disabled = false;
+  $("#alerts-submit").hidden = result.ok;
+  $("#alerts-message").textContent = result.ok ? ALERT_MODES[request.action].done : result.error;
 });
-window.addEventListener("hashchange", () => focusFilm(decodeURIComponent(location.hash.slice(1))));
+$("[data-close]").addEventListener("click", () => $("#alerts").close());
+document.querySelectorAll("[data-alerts]").forEach((b) => {
+  b.hidden = !ALERTS_API;
+  b.addEventListener("click", () => openAlerts("subscribe"));
+});
+
+// Links in emails look like #confirm=<token> and #unsubscribe=<token>; other hashes name a film.
+function followHash() {
+  const link = location.hash.match(/^#(confirm|unsubscribe)=([\w-]+)$/);
+  if (!link) return focusFilm(decodeURIComponent(location.hash.slice(1)));
+  history.replaceState(null, "", location.pathname);
+  if (ALERTS_API) openAlerts(link[1], link[2]);
+}
+window.addEventListener("hashchange", followHash);
 
 load().catch((err) => {
   $("#films").innerHTML = `<p class="empty">Couldn't load listings: ${esc(err.message)}</p>`;

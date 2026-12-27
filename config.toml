@@ -1,5 +1,4 @@
-# CinAlerts settings. Find cinema IDs on the website (tick cinemas, then "Copy config")
-# or with:  python -m cinalerts cinemas <search>
+# CinAlerts settings. Find cinema IDs with:  python -m cinalerts cinemas <search>
 
 # A film counts as a re-run if it was first released at least this many years ago.
 min_years_old = 1
@@ -7,7 +6,7 @@ min_years_old = 1
 # How many days of listings to scan.
 days_ahead = 14
 
-# Cinemas you want push alerts for, as "chain:id".
+# Cinemas for the optional ntfy push alerts, as "chain:id". Email sign-ups choose theirs on the website.
 cinemas = []
 
 # Only alert for these genres (empty = all). Options: Action, Adventure, Animation, Comedy,

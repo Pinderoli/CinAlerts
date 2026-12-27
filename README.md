@@ -1,10 +1,10 @@
 # CinAlerts
 
-Get a push notification when a UK cinema near you puts on a re-run: Interstellar, Blade Runner,
+Get an email when a UK cinema near you puts on a re-run: Interstellar, Blade Runner,
 Pan's Labyrinth, anything first released more than a year ago (configurable).
 
 There's no central listing for this, so CinAlerts scans every cinema of six chains once a day,
-works out which films are old, publishes them to a website and pings your phone.
+works out which films are old, publishes them to a website and emails people who signed up.
 
 **Website:** https://pinderoli.github.io/CinAlerts
 
@@ -38,29 +38,27 @@ Lookups are cached in `data/films.json`.
 
 ## Setup
 
-### Phone notifications
+### Email alerts
 
-1. Install **ntfy** ([iOS](https://apps.apple.com/app/ntfy/id1625396347) /
-   [Android](https://play.google.com/store/apps/details?id=io.heckel.ntfy)).
-2. Subscribe to your topic name (it's the `NTFY_TOPIC` repo secret). Anyone who knows the topic
-   can read it, so keep it random.
+Visitors sign up on the website: they choose cinemas, enter an email address and confirm it. The
+sending is done by a script in a Google account. See [`email/README.md`](email/README.md) to set it
+up. Sign-up stays hidden until its URL is in `docs/config.js`.
 
-### Pick your cinemas
+`config.toml` has the age threshold, title exclusions and the chain list.
 
-Open the website, click **Choose cinemas**, tick yours, then **Copy for config.toml**. Paste the
-result over `cinemas = []` in [`config.toml`](config.toml) and commit. You can also list IDs from the
-command line:
+### Phone notifications (optional, one person)
+
+The scanner can also push to a single [ntfy](https://ntfy.sh) topic. Set `NTFY_TOPIC` (a repo secret
+on GitHub) and list cinema IDs under `cinemas` in [`config.toml`](config.toml). To find IDs:
 
 ```sh
 python -m cinalerts cinemas leicester
 ```
 
-`config.toml` also has genre filters, the age threshold, title exclusions and the chain list.
-
 ### Where the scan runs
 
 Odeon, Curzon, Cineworld and Vue sit behind Cloudflare, which blocks data-centre IPs such as GitHub
-Actions. Everyman and Picturehouse don't. So the scan is built to run from **any number of
+Actions. Everyman and Picturehouse don't, and Curzon only blocks some of the time. So the scan is built to run from **any number of
 machines**, each contributing the chains it can reach:
 
 - Each chain's data is its own file (`docs/data/chains/<chain>.json`, `data/alerted/<chain>.json`).
@@ -69,41 +67,24 @@ machines**, each contributing the chains it can reach:
 - [`scripts/run-and-push.sh`](scripts/run-and-push.sh) is the whole job: pull, scan, alert, commit,
   push. It runs on anything with push access, such as a laptop, a Raspberry Pi or a VPS.
 
-Current runners:
+Runners:
 
 | Runner | Reaches | Setup |
 | --- | --- | --- |
-| GitHub Actions, daily 07:00 UTC ([`scan.yml`](.github/workflows/scan.yml)) | Everyman, Picturehouse (all chains with a proxy) | `NTFY_TOPIC` secret |
-| A Mac on a home network, daily 09:00 | All chains | `scripts/macos/install.sh <ntfy-topic>` |
+| GitHub Actions, daily 07:00 UTC ([`scan.yml`](.github/workflows/scan.yml)) | Everyman, Picturehouse, sometimes Curzon (all chains with a proxy) | None |
+| Home Assistant or a NAS, daily 09:00 | All chains | [`scanner/README.md`](scanner/README.md) |
+| A Mac on a home network, daily 09:00 (older option) | All chains | `scripts/macos/install.sh <ntfy-topic>` |
 
-The Mac job uses its own clone in `~/.cinalerts` and never touches your working copy. If the Mac
-was asleep at 09:00, it runs when it wakes. Logs go to `~/.cinalerts/scan.log`. Remove it with
+The Mac job uses its own clone in `~/.cinalerts` and logs to `~/.cinalerts/scan.log`. Remove it with
 `scripts/macos/uninstall.sh`.
 
-**To stop depending on any one device**, add a `CINALERTS_PROXY` repo secret
+**To scan without any device at home**, add a `CINALERTS_PROXY` repo secret
 (`http://user:pass@host:port`). Chain requests then go through it, and Actions alone can scan
 everything. A residential proxy is needed, because data-centre proxies get blocked the same way.
 IMDb, Wikidata and ntfy requests never use the proxy.
 
 You get one alert per film per cinema. If a film stops showing there for 30 days and comes back,
 you get alerted again.
-
-## Towards a public app
-
-What already supports public use:
-
-- The website is static and needs no accounts. Cinema choices are stored in the visitor's browser.
-- Scanning is decoupled from any device: proxy plus Actions, or any cheap always-on box.
-- The data is plain JSON per chain, which an iOS app could read directly.
-
-What's still personal: alerts come from `config.toml`, meaning one set of cinemas sent to one
-ntfy topic. Options for per-user alerts:
-
-1. **Per-cinema ntfy topics.** Publish each cinema's new re-runs to its own topic (e.g.
-   `cinalerts-odeon-153`), and the site's picker shows "subscribe" links. No backend or accounts,
-   but it needs a self-hosted ntfy server, since ntfy.sh limits daily messages.
-2. **A small backend.** Store users' cinemas and genres, and send through Web Push or APNs. This is
-   the route for an App Store app.
 
 ## Running locally
 
@@ -113,6 +94,7 @@ python3 -m venv .venv  # Python 3.11+ && .venv/bin/pip install -r requirements.t
 .venv/bin/python -m cinalerts run --dry-run --chains odeon --days 3
 NTFY_TOPIC=your-topic .venv/bin/python -m cinalerts test-notify
 .venv/bin/python -m pytest
+node --test tests/alerts.test.js
 ```
 
 Preview the website with `python3 -m http.server -d docs`.
@@ -126,5 +108,7 @@ cinalerts/
   identify.py   IMDb + Wikidata matching, cached
   run.py        scan → find re-runs → write site data → alert
 docs/           the GitHub Pages site (static HTML/JS reading docs/data/*.json)
-data/           lookup cache and alert history
+data/           lookup cache and ntfy alert history
+scanner/        container for Home Assistant or a NAS
+email/          Google Apps Script that handles sign-ups and sends alerts
 ```
