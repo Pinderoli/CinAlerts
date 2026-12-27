@@ -2203,7 +2203,7 @@
   "checked": "2026-12-04T09:14:24"
  },
  "disney s hexed||": {
-  "checked": "2026-12-20T13:10:13"
+  "checked": "2026-12-27T14:23:08"
  },
  "disney s hexed||jones,steinfeld,ullman,veerasunthorn": {
   "checked": "2026-11-23T19:11:20"
@@ -3247,6 +3247,13 @@
   "poster": "https://m.media-amazon.com/images/M/MV5BOGU1NDE4ZWQtODU4My00NzNlLWI4NzItNWMzZjI1MjlkNzYwXkEyXkFqcGc@._V1_.jpg",
   "title": "Gondhal",
   "year": 2025
+ },
+ "good trip||": {
+  "checked": "2026-12-27T14:23:08",
+  "imdb": "tt38489397",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOGI0NDQ2NDQtMGU0Yy00ZWE4LWIxNWItNGRlMzJkMjU2NmExXkEyXkFqcGc@._V1_.jpg",
+  "title": "Good Trip",
+  "year": 2026
  },
  "green screen derek vs derek||": {
   "checked": "2026-10-22T22:26:33",
@@ -4898,10 +4905,10 @@
   "year": 2026
  },
  "lord of the rings the fellowship of the ring x||": {
-  "checked": "2026-12-20T13:10:16"
+  "checked": "2026-12-27T14:23:11"
  },
  "lord of the rings the return of the king ee||": {
-  "checked": "2026-12-20T13:10:15"
+  "checked": "2026-12-27T14:23:10"
  },
  "lord of the rings the rings of power ep 7|2026|": {
   "checked": "2026-11-16T09:01:09"
@@ -4913,7 +4920,7 @@
   "checked": "2026-11-16T09:01:12"
  },
  "lord of the rings the two towers ee||": {
-  "checked": "2026-12-20T13:10:15"
+  "checked": "2026-12-27T14:23:11"
  },
  "lord of the rings trilogy extended editions||": {
   "checked": "2026-12-06T16:18:22"
@@ -7163,7 +7170,7 @@
   "checked": "2026-10-31T09:16:28"
  },
  "screenwriting salon||": {
-  "checked": "2026-11-29T11:08:56"
+  "checked": "2026-12-27T14:23:08"
  },
  "se7en||": {
   "checked": "2026-12-26T14:05:07",
@@ -11613,6 +11620,10 @@
   ],
   "released": "2025-01-01"
  },
+ "wd|tt38489397": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt38492881": {
   "genres": [],
   "released": null
@@ -12960,6 +12971,6 @@
   "checked": "2026-12-21T16:47:46"
  },
  "zootropolis||": {
-  "checked": "2026-12-20T13:10:13"
+  "checked": "2026-12-27T14:23:08"
  }
 }
