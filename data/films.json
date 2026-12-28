@@ -86,6 +86,13 @@
  "70 syaal|2026|amby,dhillon,singh": {
   "checked": "2026-11-26T09:02:04"
  },
+ "90 minutes or less the naked gun||": {
+  "checked": "2026-12-28T17:39:31",
+  "imdb": "tt0049539",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMDk0YTU1N2UtNTVjYy00ZjQ3LWI0OTAtMjc1ZjdlNjA4OGQ2XkEyXkFqcGc@._V1_.jpg",
+  "title": "Naked Gun",
+  "year": 1956
+ },
  "aadarsha kutumbam house no 47 ak 47|2026|daggubati,pethuraj,shetty,srinivas": {
   "checked": "2026-10-27T09:11:15",
   "imdb": "tt30768979",
@@ -547,6 +554,13 @@
   "title": "Avengers: Doomsday",
   "year": 2026
  },
+ "avengers doomsday|2027|evans,hemsworth,jr,russo": {
+  "checked": "2026-12-28T17:39:31",
+  "imdb": "tt21357150",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Avengers: Doomsday",
+  "year": 2026
+ },
  "avengers doomsday||": {
   "checked": "2026-12-03T08:55:13",
   "imdb": "tt21357150",
@@ -736,7 +750,7 @@
   "year": 2026
  },
  "big ritzy quiz||": {
-  "checked": "2026-12-05T10:57:12"
+  "checked": "2026-12-28T17:39:33"
  },
  "big screen karaoke||": {
   "checked": "2026-11-27T17:24:52"
@@ -1609,6 +1623,13 @@
   "imdb": "tt50521369",
   "poster": "https://m.media-amazon.com/images/M/MV5BMTQyZGVmOTQtMjI2MS00M2NmLTllYWYtMzdjMzAxZmZhMDU5XkEyXkFqcGc@._V1_.jpg",
   "title": "Chicken Shop Date: The Final Series",
+  "year": 2026
+ },
+ "christiania|2027|forchhammer": {
+  "checked": "2026-12-28T17:39:30",
+  "imdb": "tt39390610",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTg3YmI1Y2MtNWI1OS00ZjkxLWEyMWUtM2FkODc2NjY2MTYxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Christiania",
   "year": 2026
  },
  "christmas cartoons create festive characters and greetings cards||": {
@@ -2890,6 +2911,13 @@
  },
  "flow|2025|zilbalodis": {
   "checked": "2026-10-29T09:01:40",
+  "imdb": "tt4772188",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTcxYjk2MzItNTgxNy00MjM5LTg5NTItM2EzZTQ4NzgxMDU0XkEyXkFqcGc@._V1_.jpg",
+  "title": "Flow",
+  "year": 2024
+ },
+ "flow|2027|zilbalodis": {
+  "checked": "2026-12-28T17:39:30",
   "imdb": "tt4772188",
   "poster": "https://m.media-amazon.com/images/M/MV5BYTcxYjk2MzItNTgxNy00MjM5LTg5NTItM2EzZTQ4NzgxMDU0XkEyXkFqcGc@._V1_.jpg",
   "title": "Flow",
@@ -4706,6 +4734,13 @@
  "la troisieme nuit||auteuil,bajrami,reinartz": {
   "checked": "2026-11-09T09:02:07"
  },
+ "labyrinth|2024|bowie,connelly,froud,henson": {
+  "checked": "2026-12-28T17:39:31",
+  "imdb": "tt38128471",
+  "poster": "https://m.media-amazon.com/images/M/MV5BZWJhNmEwYWQtYjc4Yi00NWEzLTk0MTktMmVjZjEwMWQyODIxXkEyXkFqcGc@._V1_.jpg",
+  "title": "Labyrinth",
+  "year": 2025
+ },
  "lady|2026|abrahams,clifford,cowan,kynaston": {
   "checked": "2026-11-10T09:02:23",
   "imdb": "tt35636239",
@@ -4889,7 +4924,7 @@
   "year": 1994
  },
  "live music night||": {
-  "checked": "2026-11-27T17:24:51"
+  "checked": "2026-12-28T17:39:33"
  },
  "lmf blockhead microbudget feature workshop||": {
   "checked": "2026-11-09T17:26:18"
@@ -5766,6 +5801,9 @@
  },
  "not another film quiz||": {
   "checked": "2026-11-26T17:40:27"
+ },
+ "nova 78|2027|brookner": {
+  "checked": "2026-12-28T17:39:31"
  },
  "nuisance bear|2026|weisman": {
   "checked": "2026-11-21T09:42:17",
@@ -7063,7 +7101,7 @@
   "year": 2024
  },
  "sarah and duck creative collaborations||": {
-  "checked": "2026-12-21T16:47:45"
+  "checked": "2026-12-28T17:39:33"
  },
  "sathyavin savithri|2026|manjunath,mysskin,parvathi,vijaay": {
   "checked": "2026-11-26T09:02:00"
@@ -8409,6 +8447,12 @@
    "comedy film"
   ],
   "released": "1953-08-27"
+ },
+ "wd|tt0049539": {
+  "genres": [
+   "Western film"
+  ],
+  "released": "1956-01-01"
  },
  "wd|tt0050976": {
   "genres": [
@@ -11582,6 +11626,10 @@
   ],
   "released": "2026-11-25"
  },
+ "wd|tt38128471": {
+  "genres": [],
+  "released": null
+ },
  "wd|tt38188218": {
   "genres": [
    "crime film",
@@ -11855,6 +11903,10 @@
   "released": null
  },
  "wd|tt39390509": {
+  "genres": [],
+  "released": null
+ },
+ "wd|tt39390610": {
   "genres": [],
   "released": null
  },
