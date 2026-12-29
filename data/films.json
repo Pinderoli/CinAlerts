@@ -5645,6 +5645,13 @@
   "title": "(ne)tobuli melagiai",
   "year": 2026
  },
+ "network||": {
+  "checked": "2026-12-29T15:43:09",
+  "imdb": "tt0074958",
+  "poster": "https://m.media-amazon.com/images/M/MV5BY2E4ZGJiNTMtZTAxZC00MmVlLWI1NjYtMGVhMjhkOGEwZDhjXkEyXkFqcGc@._V1_.jpg",
+  "title": "Network",
+  "year": 1976
+ },
  "neverending story||hathaway,oliver,petersen,stronach": {
   "checked": "2026-11-22T10:17:56",
   "imdb": "tt0088323",
@@ -8688,6 +8695,17 @@
    "arthouse science fiction film"
   ],
   "released": "1976-03-18"
+ },
+ "wd|tt0074958": {
+  "genres": [
+   "comedy film",
+   "drama film",
+   "comedy drama",
+   "black comedy film",
+   "romantic comedy film",
+   "satirical film"
+  ],
+  "released": "1976-11-14"
  },
  "wd|tt0075148": {
   "genres": [
