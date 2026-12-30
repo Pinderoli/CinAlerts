@@ -6,6 +6,9 @@
   <title>CinAlerts</title>
   <meta name="description" content="Re-runs and classic films showing in UK cinemas.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎞️</text></svg>">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="theme-color" content="#0e0c0b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -31,6 +34,7 @@
       </label>
       <label class="toggle"><input type="checkbox" id="mine"> My cinemas only</label>
       <button id="pick" class="button">Choose cinemas <span id="pick-count"></span></button>
+      <button id="alerts-open" class="button ghost" hidden>Get alerts</button>
     </div>
     <div class="chips" id="chains"></div>
     <div class="chips" id="genres"></div>
@@ -52,6 +56,33 @@
         <button type="button" id="copy" class="button">Copy for config.toml</button>
       </footer>
       <pre id="config-out" hidden></pre>
+    </form>
+  </dialog>
+
+  <dialog id="alerts">
+    <form method="dialog" class="picker">
+      <header>
+        <h2>Alerts</h2>
+        <button class="close" value="close" aria-label="Close">✕</button>
+      </header>
+      <p id="alerts-status" role="status"></p>
+      <label class="select">Only films released over
+        <select id="alerts-age">
+          <option value="1">1 year ago</option>
+          <option value="5">5 years ago</option>
+          <option value="10">10 years ago</option>
+          <option value="20">20 years ago</option>
+          <option value="40">40 years ago</option>
+        </select>
+      </label>
+      <fieldset class="genre-list">
+        <legend>Only these genres (none ticked means all)</legend>
+        <div id="alerts-genres"></div>
+      </fieldset>
+      <footer>
+        <button type="button" id="alerts-off" class="button ghost">Turn off</button>
+        <button type="button" id="alerts-save" class="button">Turn on alerts</button>
+      </footer>
     </form>
   </dialog>
 

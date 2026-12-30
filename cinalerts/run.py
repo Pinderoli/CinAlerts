@@ -12,7 +12,7 @@ from dataclasses import asdict
 from pathlib import Path
 
 from . import genres as genre_map
-from . import notify
+from . import notify, publish
 from .config import Config
 from .identify import Identifier
 from .models import Cinema, Screening
@@ -257,6 +257,7 @@ def run(cfg: Config, notify_enabled: bool = True, chains: list[str] | None = Non
     if write:
         ident.save()
         write_site(cinemas, reruns, status, cfg)
+        publish.upload([SITE_DATA / "chains" / f"{c}.json" for c, st in status.items() if st.get("ok")])
     if cfg.cinemas:
         scanned = [c for c, st in status.items() if st.get("ok")]
         all_cinemas = {c.id: asdict(c) for c in cinemas}

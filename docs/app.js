@@ -200,7 +200,9 @@ document.addEventListener("click", (e) => {
   }
 });
 
+let pickedBefore = "";
 $("#pick").addEventListener("click", () => {
+  pickedBefore = [...state.myCinemas].sort().join();
   $("#cinema-search").value = "";
   $("#config-out").hidden = true;
   renderCinemaList();
@@ -228,8 +230,118 @@ $("#copy").addEventListener("click", async () => {
   try { await navigator.clipboard.writeText(text); $("#copy").textContent = "Copied"; } catch { $("#copy").textContent = "Copy from below"; }
   setTimeout(() => ($("#copy").textContent = "Copy for config.toml"), 2000);
 });
+
+// Alerts. Only the Cloudflare site has the API behind them; elsewhere the button stays hidden.
+const ALERT_GENRES = ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy",
+  "History", "Horror", "Music", "Mystery", "Romance", "Sci-Fi", "Thriller", "War", "Western"];
+const alerts = { on: false, age: 1, genres: [], ...store.get("alerts", {}) };
+let pushKey;
+
+async function api(method, body) {
+  const r = await fetch("api/subscription", { method, body: JSON.stringify(body) });
+  if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? `error ${r.status}`);
+}
+
+const registration = () => navigator.serviceWorker.getRegistration();
+
+function setAlertsOn(on) {
+  alerts.on = on;
+  store.set("alerts", alerts);
+  $("#alerts-open").textContent = on ? "Alerts on" : "Get alerts";
+}
+
+async function setUpAlerts() {
+  const r = await fetch("api/config").catch(() => null);
+  if (!r?.ok) return;
+  pushKey = (await r.json()).vapidPublicKey;
+  $("#copy").hidden = true;
+  $("#alerts-open").hidden = false;
+  // The browser can drop a subscription by itself (e.g. permission removed).
+  const sub = alerts.on && "serviceWorker" in navigator && (await (await registration())?.pushManager.getSubscription());
+  setAlertsOn(Boolean(sub));
+}
+
+function alertsBlocker() {
+  const ios = /iPhone|iPad/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (ios && !navigator.standalone)
+    return "On iPhone and iPad, tap Share, then Add to Home Screen. Open CinAlerts from there, choose your cinemas and turn on alerts.";
+  if (!("serviceWorker" in navigator && "PushManager" in window && "Notification" in window)) return "This browser doesn't support alerts.";
+  if (Notification.permission === "denied") return "Notifications are blocked for this site. Allow them in your browser's settings first.";
+  if (!state.myCinemas.size) return "Choose some cinemas first.";
+  return null;
+}
+
+function openAlerts() {
+  const blocker = alertsBlocker();
+  const n = state.myCinemas.size;
+  $("#alerts-status").textContent = blocker ?? `Get a notification on this device when a re-run is listed at your ${n === 1 ? "cinema" : `${n} cinemas`}.`;
+  $("#alerts-age").value = String(alerts.age);
+  $("#alerts-genres").innerHTML = ALERT_GENRES.map((g) =>
+    `<label><input type="checkbox" value="${g}"${alerts.genres.includes(g) ? " checked" : ""}> ${g}</label>`).join("");
+  $("#alerts-save").textContent = alerts.on ? "Save" : "Turn on alerts";
+  $("#alerts-save").disabled = Boolean(blocker);
+  $("#alerts-off").hidden = !alerts.on;
+  $("#alerts").showModal();
+}
+
+async function saveAlerts() {
+  if ((await Notification.requestPermission()) !== "granted") throw new Error("notifications weren't allowed");
+  await navigator.serviceWorker.register("sw.js");
+  const reg = await navigator.serviceWorker.ready;
+  const subscription = await reg.pushManager.subscribe({
+    userVisibleOnly: true,
+    applicationServerKey: Uint8Array.from(atob(pushKey.replaceAll("-", "+").replaceAll("_", "/")), (c) => c.charCodeAt(0)),
+  });
+  await api("PUT", { subscription, cinemas: [...state.myCinemas], genres: alerts.genres, minAge: alerts.age });
+  setAlertsOn(true);
+}
+
+async function stopAlerts() {
+  const sub = await (await registration())?.pushManager.getSubscription();
+  if (sub) {
+    await api("DELETE", { endpoint: sub.endpoint });
+    await sub.unsubscribe();
+  }
+  setAlertsOn(false);
+}
+
+async function alertsAction(button, action, done) {
+  button.disabled = true;
+  try {
+    await action();
+    $("#alerts-status").textContent = done;
+    $("#alerts-off").hidden = !alerts.on;
+    $("#alerts-save").textContent = alerts.on ? "Save" : "Turn on alerts";
+  } catch (err) {
+    $("#alerts-status").textContent = `That didn't work: ${err.message}`;
+  }
+  button.disabled = false;
+}
+
+$("#alerts-open").addEventListener("click", openAlerts);
+$("#alerts-save").addEventListener("click", (e) => {
+  alerts.age = Number($("#alerts-age").value);
+  alerts.genres = [...document.querySelectorAll("#alerts-genres input:checked")].map((i) => i.value);
+  alertsAction(e.target, saveAlerts, "Saved. Alerts are on for this device.");
+});
+$("#alerts-off").addEventListener("click", (e) => alertsAction(e.target, stopAlerts, "Alerts are off for this device."));
+
+// Keep alerts in step with the chosen cinemas. With none left there is nothing to alert about.
+$("#picker").addEventListener("close", async () => {
+  if (!alerts.on) return;
+  const picked = [...state.myCinemas].sort().join();
+  if (picked === pickedBefore) return;
+  try {
+    await (state.myCinemas.size ? saveAlerts() : stopAlerts());
+  } catch (err) {
+    openAlerts();
+    $("#alerts-status").textContent = `Your alerts still use the old cinemas: ${err.message}`;
+  }
+});
+
 window.addEventListener("hashchange", () => focusFilm(decodeURIComponent(location.hash.slice(1))));
 
 load().catch((err) => {
   $("#films").innerHTML = `<p class="empty">Couldn't load listings: ${esc(err.message)}</p>`;
 });
+setUpAlerts();
