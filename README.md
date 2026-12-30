@@ -101,8 +101,8 @@ that each visitor sets up for themselves. It fits Cloudflare's free plan at this
 | Queue | Sends the notifications (Web Push), retrying failures |
 
 The scan doesn't run on Cloudflare: chains that block data centres would block it there too. Each
-runner uploads what it scanned if `CINALERTS_API_URL` and `CINALERTS_INGEST_TOKEN` are set (as a
-repo variable and a repo secret for GitHub Actions, or in `~/.cinalerts/env` on the Mac). It still
+runner uploads what it scanned if `CINALERTS_API_URL` and `CINALERTS_INGEST_TOKEN` are set (for
+GitHub Actions, in `scan.yml` and as a repo secret; or in `~/.cinalerts/env` on the Mac). It still
 commits to git as well, so GitHub Pages and the `config.toml` alerts keep working.
 
 Visitors pick cinemas and press **Get alerts**. There are no accounts; the subscription belongs to

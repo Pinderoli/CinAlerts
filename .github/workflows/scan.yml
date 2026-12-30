@@ -35,7 +35,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           CINALERTS_PROXY: ${{ secrets.CINALERTS_PROXY }}
           CINALERTS_RUNNER: github-actions
-          CINALERTS_API_URL: ${{ vars.CINALERTS_API_URL }}
+          CINALERTS_API_URL: https://cinalerts.oliverpinder.workers.dev
           CINALERTS_INGEST_TOKEN: ${{ secrets.CINALERTS_INGEST_TOKEN }}
           TZ: Europe/London
         run: |
