@@ -222,6 +222,13 @@
  "ahf quadrophenia psychomania double bill||": {
   "checked": "2026-10-30T09:02:13"
  },
+ "akira||": {
+  "checked": "2026-12-30T14:59:01",
+  "imdb": "tt0094625",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNzlhZGRmZGEtM2ZjNC00MWRmLTk0MDctYzU1NzAzODIxYzEyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Akira",
+  "year": 1988
+ },
  "ali g who iz i|2026|cohen,robinson": {
   "checked": "2026-10-22T22:26:25",
   "imdb": "tt43655467",
@@ -1068,6 +1075,9 @@
   "title": "Carol",
   "year": 2015
  },
+ "cash out an evening with nick hornby|2027|": {
+  "checked": "2026-12-30T14:58:59"
+ },
  "cat in the hat 2026 in aid of medicinema||berry,carloni,gomez,hader": {
   "checked": "2026-11-25T09:00:56"
  },
@@ -1563,6 +1573,13 @@
   "title": "Kontinental '25",
   "year": 2025
  },
+ "cfs mistura||": {
+  "checked": "2026-12-30T14:59:01",
+  "imdb": "tt20779570",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNmNkMzVmZjAtNTgwMC00OTA5LWJkYWQtMDYwOTc5MmEzMmIyXkEyXkFqcGc@._V1_.jpg",
+  "title": "Mistura",
+  "year": 2024
+ },
  "cfs resurrection||": {
   "checked": "2026-10-30T09:02:03",
   "imdb": "tt29002950",
@@ -2018,6 +2035,13 @@
  },
  "de gaulle resistance|2026|abkarian,baudry,beale,lesieur": {
   "checked": "2026-10-22T22:26:27",
+  "imdb": "tt28553375",
+  "poster": "https://m.media-amazon.com/images/M/MV5BNTc1ZWJjMDEtYjY3Yy00ZjQ3LTk5ZjMtOTczNGQ3YjU3M2ZhXkEyXkFqcGc@._V1_.jpg",
+  "title": "De Gaulle: Résistance",
+  "year": 2026
+ },
+ "de gaulle resistance||": {
+  "checked": "2026-12-30T14:59:00",
   "imdb": "tt28553375",
   "poster": "https://m.media-amazon.com/images/M/MV5BNTc1ZWJjMDEtYjY3Yy00ZjQ3LTk5ZjMtOTczNGQ3YjU3M2ZhXkEyXkFqcGc@._V1_.jpg",
   "title": "De Gaulle: Résistance",
@@ -3652,6 +3676,13 @@
   "title": "Heysel 85",
   "year": 2026
  },
+ "high and low|2027|kagawa,kurosawa,mifune,nakadai": {
+  "checked": "2026-12-30T14:58:58",
+  "imdb": "tt0057565",
+  "poster": "https://m.media-amazon.com/images/M/MV5BMGJiNzllYjktODAzNS00OGUzLTlmY2MtMjA2ZTZhYTY1OTc4XkEyXkFqcGc@._V1_.jpg",
+  "title": "High and Low",
+  "year": 1963
+ },
  "high and low||": {
   "checked": "2026-12-21T16:47:44",
   "imdb": "tt0057565",
@@ -4931,6 +4962,13 @@
  },
  "lmf making your microbudget feature workshop||": {
   "checked": "2026-11-09T17:26:18"
+ },
+ "long winter|2027|balfe,haigh,hechinger,rulfo": {
+  "checked": "2026-12-30T14:58:58",
+  "imdb": "tt38220998",
+  "poster": "https://m.media-amazon.com/images/M/MV5BYTBiMzZmNTMtMTg3MC00MjI1LWExMWUtMzFmZWVlMDZhNzFlXkEyXkFqcGc@._V1_.jpg",
+  "title": "A Long Winter",
+  "year": 2026
  },
  "long winter||": {
   "checked": "2026-11-02T09:01:20",
@@ -7183,6 +7221,13 @@
  "screen hire 4 hours|2020|": {
   "checked": "2026-11-18T09:02:24"
  },
+ "screen talks a room with a view|2027|carter,dench,ivory,smith": {
+  "checked": "2026-12-30T14:58:59",
+  "imdb": "tt0091867",
+  "poster": "https://m.media-amazon.com/images/M/MV5BOTkwNTZhMWUtOTNmZC00NmE0LWExOGItMzJiNzEyNWNmODI1XkEyXkFqcGc@._V1_.jpg",
+  "title": "A Room with a View",
+  "year": 1986
+ },
  "screen talks cool runnings|2026|candy,doug,turteltaub,yoba": {
   "checked": "2026-11-17T16:51:22",
   "imdb": "tt0106611",
@@ -8864,6 +8909,13 @@
   ],
   "released": "1986-01-01"
  },
+ "wd|tt0091867": {
+  "genres": [
+   "drama film",
+   "romantic comedy film"
+  ],
+  "released": "1986-04-11"
+ },
  "wd|tt0093177": {
   "genres": [
    "horror film",
@@ -10213,6 +10265,12 @@
    "adventure film"
   ],
   "released": "2026-10-22"
+ },
+ "wd|tt20779570": {
+  "genres": [
+   "drama film"
+  ],
+  "released": "2024-01-01"
  },
  "wd|tt2096350": {
   "genres": [],
@@ -13039,6 +13097,9 @@
  },
  "zog||": {
   "checked": "2026-12-21T16:47:46"
+ },
+ "zootropolis 2||": {
+  "checked": "2026-12-30T14:59:01"
  },
  "zootropolis||": {
   "checked": "2026-12-27T14:23:08"
