@@ -1,7 +1,8 @@
 import { env } from "cloudflare:workers";
 import type { PendingDetail } from "./alerts.ts";
 
-export const CHAINS = ["odeon", "cineworld", "vue", "picturehouse", "everyman", "curzon"];
+// "test" is temporary, for trying out alerts.
+export const CHAINS = ["odeon", "cineworld", "vue", "picturehouse", "everyman", "curzon", "test"];
 /** Alert again if a film disappears from a cinema for this long and comes back. */
 const REALERT_DAYS = 30;
 const DAY_MS = 86_400_000;

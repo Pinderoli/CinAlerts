@@ -1,4 +1,4 @@
-const CHAIN_ORDER = ["odeon", "cineworld", "vue", "picturehouse", "everyman", "curzon"];
+const CHAIN_ORDER = ["odeon", "cineworld", "vue", "picturehouse", "everyman", "curzon", "test"]; // "test" is temporary, for trying out alerts
 const VISIBLE_VENUES = 3;
 const VISIBLE_TIMES = 6;
 
