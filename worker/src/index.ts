@@ -1,5 +1,5 @@
 import { env } from "cloudflare:workers";
-import { checkStale, deliver, dispatchAlerts, isDaytime } from "./alerts.ts";
+import { deliver, dispatchAlerts, isDaytime } from "./alerts.ts";
 import type { PushJob } from "./alerts.ts";
 import { CHAINS, ingest, problemWith } from "./listings.ts";
 import type { ChainFile } from "./listings.ts";
@@ -199,14 +199,8 @@ export default {
 
 	async scheduled(controller) {
 		const now = new Date(controller.scheduledTime);
-		if (!isDaytime(now)) {
-			return;
-		}
-		// Independent jobs: one failing shouldn't stop the other, but should mark the run as failed.
-		const results = await Promise.allSettled([dispatchAlerts(now), checkStale(now)]);
-		const failed = results.filter((r) => r.status === "rejected");
-		if (failed.length) {
-			throw new AggregateError(failed.map((r) => r.reason as unknown));
+		if (isDaytime(now)) {
+			await dispatchAlerts(now);
 		}
 	},
 

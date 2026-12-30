@@ -39,7 +39,6 @@ interface Subscription {
 }
 
 const SETTLE_MS = 5 * 60_000;
-const STALE_MS = 36 * 3_600_000;
 const MAX_LINES = 6;
 
 const londonHour = new Intl.DateTimeFormat("en-GB", {
@@ -167,44 +166,4 @@ export async function deliver(message: Message<PushJob>): Promise<void> {
 			host: new URL(sub.endpoint).hostname,
 		});
 	}
-}
-
-/** Tell the owner, once, when a chain's data stops updating, and again when it recovers. */
-export async function checkStale(now: Date): Promise<void> {
-	const { results } = await env.DB.prepare(
-		"SELECT chain, generated, stale_alerted FROM chains ORDER BY chain",
-	).all<{ chain: string; generated: string; stale_alerted: number }>();
-	const isStale = (r: { generated: string }) => now.getTime() - Date.parse(r.generated) > STALE_MS;
-	const changed = results.filter((r) => isStale(r) !== Boolean(r.stale_alerted));
-	if (!changed.length) {
-		return;
-	}
-	const lines = changed.map((r) =>
-		isStale(r)
-			? `${r.chain}: no update since ${r.generated.slice(0, 10)}`
-			: `${r.chain}: updating again`,
-	);
-	const response = await fetch("https://ntfy.sh", {
-		method: "POST",
-		body: JSON.stringify({
-			topic: env.NTFY_TOPIC,
-			title: "CinAlerts scan status",
-			message: lines.join("\n"),
-			click: env.SITE_URL,
-		}),
-	});
-	await response.body?.cancel();
-	if (!response.ok) {
-		// Leave the flags alone so the next run tries again.
-		console.error({ event: "owner_alert_failed", status: response.status, lines });
-		return;
-	}
-	await env.DB.batch(
-		changed.map((r) =>
-			env.DB.prepare("UPDATE chains SET stale_alerted = ? WHERE chain = ?").bind(
-				Number(isStale(r)),
-				r.chain,
-			),
-		),
-	);
 }

@@ -1,7 +1,7 @@
 import { env, exports } from "cloudflare:workers";
 import { afterEach, beforeEach, expect, it, vi } from "vite-plus/test";
 import schema from "../migrations/0001_init.sql?raw";
-import { checkStale, dispatchAlerts, isDaytime } from "../src/alerts.ts";
+import { dispatchAlerts, isDaytime } from "../src/alerts.ts";
 import type { PushJob } from "../src/alerts.ts";
 import worker from "../src/index.ts";
 
@@ -198,29 +198,6 @@ it.each([
 	expect({ retried: retry.mock.calls.length > 0, remaining: rows.results.length }).toEqual(
 		expected,
 	);
-});
-
-it("warns the owner once when a chain goes stale, retrying if that fails, and again on recovery", async () => {
-	await upload([]);
-	const fetched = vi.spyOn(globalThis, "fetch");
-	const messages = () =>
-		fetched.mock.calls.map(
-			([, init]) => (JSON.parse(init?.body as string) as { message: string }).message,
-		);
-	await checkStale(new Date());
-	expect(messages()).toEqual([]);
-
-	advance(37 * HOUR);
-	fetched.mockResolvedValueOnce(new Response(null, { status: 429 }));
-	await checkStale(new Date());
-	fetched.mockImplementation(async () => new Response("{}"));
-	await checkStale(new Date());
-	await checkStale(new Date());
-	expect(messages()).toEqual(Array(2).fill("odeon: no update since 2026-12-20"));
-
-	await upload([]);
-	await checkStale(new Date());
-	expect(messages().at(-1)).toBe("odeon: updating again");
 });
 
 it("only sends during the UK day, including in summer time", () => {

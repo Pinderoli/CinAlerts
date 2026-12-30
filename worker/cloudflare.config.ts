@@ -3,6 +3,7 @@ import * as entrypoint from "./src/index.ts" with { type: "cf-worker" };
 import type { PushJob } from "./src/alerts.ts";
 
 export default defineConfig({
+	accountId: "58eb162acaa3675fc0d142a8f6e5c4ee",
 	worker: {
 		name: "cinalerts",
 		compatibilityDate: "2026-12-17",
@@ -18,8 +19,7 @@ export default defineConfig({
 		},
 		env: {
 			ASSETS: bindings.assets(),
-			// Placeholder ID, enough for local development. Replace it with the real database's ID.
-			DB: bindings.d1({ name: "cinalerts", id: "00000000-0000-4000-8000-000000000001" }),
+			DB: bindings.d1({ name: "cinalerts", id: "277ff181-c834-425b-933a-af77923ec093" }),
 			PUSH: bindings.queue<PushJob>({ name: "cinalerts-push" }),
 			SUBSCRIBE_LIMIT: bindings.rateLimit({
 				namespace: "1001",
@@ -29,7 +29,6 @@ export default defineConfig({
 			// Create values for these with `npm run secrets`.
 			INGEST_TOKEN: bindings.secret(),
 			VAPID_JWK: bindings.secret(),
-			NTFY_TOPIC: bindings.secret(),
 		},
 		triggers: [
 			triggers.scheduled({ schedule: "*/15 * * * *" }),

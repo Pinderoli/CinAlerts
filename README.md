@@ -97,7 +97,7 @@ that each visitor sets up for themselves. It fits Cloudflare's free plan at this
 | --- | --- |
 | Worker | Serves the site, and listings at the same `data/chains/<chain>.json` URLs |
 | D1 database | Latest listings, what has been seen where, and alert subscriptions |
-| Scheduled job, every 15 minutes, 08:00 to 21:00 UK time | Groups new re-runs into one notification per person. Warns the owner through ntfy when a chain hasn't updated for 36 hours, and again when it recovers |
+| Scheduled job, every 15 minutes, 08:00 to 21:00 UK time | Groups new re-runs into one notification per person |
 | Queue | Sends the notifications (Web Push), retrying failures |
 
 The scan doesn't run on Cloudflare: chains that block data centres would block it there too. Each
@@ -110,13 +110,15 @@ that browser. On iPhone and iPad, the site has to be added to the Home Screen fi
 
 ### Deploying
 
-From `worker/`, after `npm ci` and `npx cf auth login`:
+To update the live site, run `npm run deploy` in `worker/` after `npm ci` and `npx cf auth login`.
 
-1. Create the database with `npx cf d1 create --name cinalerts`, and put its ID in
-   `cloudflare.config.ts` in place of the placeholder.
+To set it up from scratch in another account:
+
+1. Create the database with `npx cf d1 create --name cinalerts`, and put its ID and
+   your account ID in `cloudflare.config.ts`.
 2. Create the queue with `npx cf queues create --queue-name cinalerts-push`.
 3. `npx cf d1 migrations apply <database-id>`
-4. `npm run secrets -- <ntfy topic for scan warnings>`. This writes `.env.production.local`. Keep a
+4. `npm run secrets`. This writes `.env.production.local`. Keep a
    copy: replacing `VAPID_JWK` later cancels everyone's alerts.
 5. `npm run deploy -- --secrets-file .env.production.local`
 6. Set the two `CINALERTS_` values on each runner, then run `python -m cinalerts publish` to upload

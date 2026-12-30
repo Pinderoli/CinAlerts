@@ -3,11 +3,6 @@
 import { randomBytes, webcrypto } from "node:crypto";
 import { writeFileSync } from "node:fs";
 
-const topic = process.argv[2];
-if (!topic) {
-	console.error("usage: npm run secrets -- <ntfy topic for scan warnings>");
-	process.exit(1);
-}
 const { privateKey } = await webcrypto.subtle.generateKey(
 	{ name: "ECDSA", namedCurve: "P-256" },
 	true,
@@ -18,8 +13,7 @@ const file = ".env.production.local";
 writeFileSync(
 	file,
 	`INGEST_TOKEN=${randomBytes(32).toString("base64url")}\n` +
-		`VAPID_JWK='${JSON.stringify({ kty, crv, x, y, d })}'\n` +
-		`NTFY_TOPIC=${topic}\n`,
+		`VAPID_JWK='${JSON.stringify({ kty, crv, x, y, d })}'\n`,
 	{ flag: "wx", mode: 0o600 },
 );
 console.log(`Wrote ${file}`);

@@ -8,7 +8,6 @@ export default defineConfig({
 			miniflare: {
 				bindings: {
 					INGEST_TOKEN: "test-token",
-					NTFY_TOPIC: "test-topic",
 					// A throwaway key, used only by these tests.
 					VAPID_JWK: JSON.stringify({
 						kty: "EC",
